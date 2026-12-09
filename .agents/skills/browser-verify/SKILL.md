@@ -19,6 +19,9 @@ agent-browser snapshot -i
 # Full-page screenshot
 agent-browser screenshot /path/to/output.png
 
+# Set viewport (mobile testing)
+agent-browser set viewport 390 844
+
 # Close the browser
 agent-browser close
 ```
