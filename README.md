@@ -1,34 +1,74 @@
-# Project Doomsday — Evidence Archive
+# Project Doomsday — Investigative Archive
 
-A static, multi-page investigative website about Marvel Studios' *Avengers: Doomsday*.
+A source-led, ten-page static website investigating Marvel Studios' *Avengers: Doomsday*.
 
 ## Pages
 
-- `index.html` — Command centre
-- `dossier.html` — Searchable evidence ledger with six evidence classifications
-- `architect.html` — Doctor Doom
-- `multiverse.html` — MCU timeline and universe map
-- `gathering.html` — Character affiliations and cast
-- `evidence.html` — Trailers, bonus scenes and promotional clues
-- `comics.html` — Comic-book source material
-- `theories.html` — Three competing reconstructions
-- `reconstruction.html` — Leading predicted narrative
-- `sources.html` — Dated source registry
+| File | Purpose |
+|---|---|
+| `index.html` | Command centre: key discoveries, central questions and the leading hypothesis |
+| `dossier.html` | Searchable evidence ledger with six evidence classifications |
+| `architect.html` | Victor von Doom, his motive and the Reed/Sue relationships |
+| `multiverse.html` | MCU continuity, universe map and chronology |
+| `gathering.html` | Character affiliations and characters identified through tie-in scenes |
+| `evidence.html` | Trailers, public clips, event footage reports and official still gallery |
+| `comics.html` | Comic-book precedents, including the 2015 *Secret Wars* event |
+| `theories.html` | Competing reconstructions, leak audit and the sequel-structure deduction |
+| `reconstruction.html` | A predicted narrative with explicit uncertainty |
+| `sources.html` | Dated, classified source registry |
 
 ## Run locally
 
-Open `index.html` in a browser, or serve the repository root with any static HTTP server. There is no package installation or build step.
+Open `index.html` in a browser, or serve the repository root with any static HTTP server. No package installation or build step is required.
+
+For example, from the repository directory:
+
+```sh
+python -m http.server 8000
+```
+
+Then open `http://localhost:8000`.
 
 ## GitHub Pages
 
-In the repository's **Settings → Pages**, select deployment from the `main` branch and the root folder. This repository contains a plain static site and an included `.nojekyll` marker.
+The site is plain static HTML, CSS and JavaScript. To publish it, open **Settings → Pages**, select deployment from the `main` branch and the root folder, then wait for the Pages deployment to finish. The repository includes `.nojekyll`.
 
-## Research policy
+The public deployment URL was not verified during this audit; repository commits being present does not by itself prove that Pages is serving the site.
 
-The archive is a pre-release reconstruction with a research cut-off of **9 December 2026**. Claims are classified as Confirmed, Corroborated, Reported, Unverified, Inference or Speculation. Reported scene descriptions are never presented as directly inspectable footage; creator interviews are attributed to the speaker; and comic-book parallels are treated as interpretive context, not as plot proof.
+## Interaction and accessibility
 
-The former `avengers-doomsday-investigation.html` address redirects to the command centre. The old single-page draft was replaced because its presentation of some bonus scenes as film-opening sequences, its blanket rating claim, and several leak-derived conclusions needed correction.
+- The dossier's search box and classification selector filter evidence entries.
+- The multiverse timeline has a working year filter.
+- All pages share the same navigation, stylesheet and footer.
+- Layouts adapt to mobile widths.
+- Reduced-motion preferences are respected.
+- External links open in a new tab with `rel="noopener noreferrer"`.
+
+## Research cut-off and evidence policy
+
+**Research cut-off: 9 December 2026.** This is a pre-release investigation, not a review or a spoiler report.
+
+Every substantive claim should be classified as one of:
+
+- **Confirmed** — official studio material or directly inspectable released footage.
+- **Corroborated** — independently supported by multiple credible sources, without direct official confirmation.
+- **Reported** — a recognised outlet's account or an on-record interview.
+- **Unverified** — leaks, anonymous posts and claims without authenticated provenance.
+- **Inference** — a reasoned conclusion derived from evidence.
+- **Speculation** — a plausible possibility beyond what the evidence establishes.
+
+A source may be reliable for one narrow claim and irrelevant to another. A quote from a filmmaker is evidence of what that person said; it is not the same as a scene in the film. A Reddit retrospective is not independent corroboration of the underlying leak. Comic-book parallels provide an interpretive model, not proof of an adaptation.
+
+The archive deliberately does **not** treat Feige's comments about the singular-world setting of *Secret Wars* and looking to the comics as confirmation that *Doomsday* ends with Doom victorious. The ending remains a prediction. Likewise, a preview-reel sequence is not automatically the feature film's first scene.
+
+## Current audit notes
+
+The current source registry contains 52 uniquely identified records (S01–S52) and the dossier contains 47 evidence entries (E-001–E-047). The registry distinguishes primary official clips from second-hand scene descriptions, and records the source publication date separately from the event date when known.
+
+The official still gallery uses image assets linked from Disney's current film page. Those stills are credited to Marvel Studios / Disney and are promotional evidence, not plot summaries.
+
+The former `avengers-doomsday-investigation.html` address redirects visitors to `index.html`.
 
 ## Attribution
 
-Unofficial fan research. Official promotional imagery remains the property of Marvel Studios / Disney and is linked from its official film page. This project is not affiliated with Marvel Studios, Disney or Marvel Comics.
+Unofficial fan research. Official promotional imagery remains the property of Marvel Studios / Disney. This project is not affiliated with Marvel Studios, Disney or Marvel Comics.
