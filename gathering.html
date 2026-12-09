@@ -1,164 +1,104 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Gathering — Project Doomsday</title>
-<link rel="stylesheet" href="styles.css">
+<meta name="theme-color" content="#090d0b">
+<meta name="description" content="Project Doomsday — an evidence-led investigative archive into Marvel Studios' Avengers: Doomsday.">
+<title>The Gathering · Project Doomsday</title>
+<link rel="preconnect" href="https://cdn.marvel.com">
+<link rel="stylesheet" href="assets/site.css">
+<script defer src="assets/site.js"></script>
 </head>
 <body>
-
-<nav class="site-nav">
-  <div class="bar">
-    <a class="brand" href="index.html"><span class="glyph">PD</span> Project Doomsday <span class="sub">Archive</span></a>
-    <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Menu">☰</button>
-    <div class="nav-links">
-      <a href="index.html">Command Centre</a>
-      <a href="dossier.html">Dossier</a>
-      <a href="architect.html">The Architect</a>
-      <a href="multiverse.html">Multiverse</a>
-      <a href="gathering.html" class="active">Gathering</a>
-      <a href="evidence.html">Evidence Room</a>
-      <a href="comics.html">Comics</a>
-      <a href="theories.html">Theories</a>
-      <a href="reconstruction.html">Reconstruction</a>
-      <a href="sources.html">Sources</a>
-    </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="masthead">
+    <a class="identity" href="index.html" aria-label="Project Doomsday command centre">
+      <span class="sigil" aria-hidden="true">D</span>
+      <span class="identity-text"><b>PROJECT DOOMSDAY</b><small>Multiversal intelligence archive</small></span>
+    </a>
+    <div class="mast-meta"><span>ARCHIVE / 2026</span><span class="live-dot"></span><span>RESEARCH CUT-OFF · 09 DEC 2026</span></div>
   </div>
-</nav>
-
-<header class="page-head">
-  <div class="wrap">
-    <div class="crumb"><a href="index.html">Command Centre</a> · Case File 003</div>
-    <span class="secnum">The gathering</span>
-    <h2 class="sec">Characters and alliances</h2>
-    <p class="lede">The largest cast Marvel has assembled, organised by affiliation, relationship and possible narrative function. Not a list of actors — a map of who matters and why.</p>
-  </div>
+  <nav class="primary-nav" aria-label="Main navigation"><a href="index.html" ><span>00</span>Command centre</a><a href="dossier.html" ><span>01</span>The dossier</a><a href="architect.html" ><span>02</span>The architect</a><a href="multiverse.html" ><span>03</span>The multiverse</a><a href="gathering.html" aria-current="page"><span>04</span>The gathering</a><a href="evidence.html" ><span>05</span>Evidence room</a><a href="comics.html" ><span>06</span>Comic archive</a><a href="theories.html" ><span>07</span>Theories</a><a href="reconstruction.html" ><span>08</span>Final reconstruction</a><a href="sources.html" ><span>09</span>Source registry</a></nav>
 </header>
+<main id="main" class="page-wrap">
 
-<main>
-  <section>
-    <div class="wrap reading">
-      <span class="secnum">01 · The Avengers (Earth-616)</span>
-      <h3>Sam Wilson's team</h3>
-      <p>Sam has been rebuilding an Avengers team for months. The film is set in 2029, months after <em>Brave New World</em>. <span class="tag t-reported">Reported</span> Feige's framing is exact: "years of seemingly no organised Avengers team, and that's exactly when they face these incursions." <span class="tag t-reported">Reported</span></p>
-      <div class="grid g3">
-        <div class="card"><h4>Sam Wilson / Captain America</h4><p>The leader who has to hold a fractured team together. His arc is about earning authority without the super-soldier serum.</p></div>
-        <div class="card"><h4>Thor</h4><p>A mature, stoic father and leader. "A more mature, stoic version and an understanding of his need to step up and be a leader, but also to be a father." <span class="tag t-reported">Reported</span> Co-lead of the final battle.</p></div>
-        <div class="card"><h4>Steve Rogers</h4><p>Not Captain America anymore. A civilian father in a stolen life. The film's emotional test case.</p></div>
-        <div class="card"><h4>Ant-Man</h4><p>Present at Tony's funeral in the leaked prologue; the time-travel heist's author. His guilt is thematic.</p></div>
-        <div class="card"><h4>Shang-Chi</h4><p>Prominent in the trailer, no clear story function yet. The Ten Rings beacon is unresolved.</p></div>
-        <div class="card"><h4>Wong</h4><p>Sorcerer Supreme. Natural Strange substitute if Strange is absent.</p></div>
-      </div>
+<header class="page-heading">
+  <p class="eyebrow">FILE 04 · THE GATHERING</p><h1>A cast arranged by <em>world and allegiance.</em></h1>
+  <p>The official Disney+ cast guide is the baseline for named characters. Groupings below follow the guide where possible; they describe established affiliations, not guaranteed teams or story alliances. <a class="src" href="sources.html#s02" aria-label="Source S02">S02</a></p>
+</header>
+<section class="section-block">
+  <div class="roster-note"><span class="eyebrow">ROSTER RULE</span><p>An announced actor is not automatically a confirmed plot role. A character being targeted in a tie-in scene is not the same as appearing in the studio's full cast guide. Keep the distinction visible.</p></div>
+  <div class="section-heading"><div><span class="eyebrow">THE THREE CENTRAL FRANCHISES</span><h2>Three histories converge.</h2></div></div>
+  <div class="roster-group">
+    <div class="roster-heading"><span>01</span><div><h3>The Avengers and their allies</h3><p>Returning heroes whose stories have been shaped by the Infinity Saga and the later Multiverse Saga.</p></div></div>
+    <div class="roster-table">
+      <div><b>Steve Rogers</b><span>Chris Evans</span><p>Returns after the conclusion of <i>Endgame</i>. The final trailer and the Encore material put his return in direct contact with Loki and Peggy. His altered life is an obvious candidate for Doom's “stolen lives” argument—but that connection is a theory.</p></div>
+      <div><b>Thor</b><span>Chris Hemsworth</span><p>Hemsworth describes a more mature, stoic Thor who must lead and act as a father. His daughter Love gives the character a different emotional stake from his earlier Avengers appearances. <a class="src" href="sources.html#s21" aria-label="Source S21">S21</a></p></div>
+      <div><b>Sam Wilson / Captain America</b><span>Anthony Mackie</span><p>The current Captain America, with a leadership role that may be tested by a coalition larger than any one Avengers team.</p></div>
+      <div><b>Scott Lang / Ant-Man</b><span>Paul Rudd</span><p>A veteran Avenger whose family ties and quantum-realm experience make him relevant to a multiversal crisis.</p></div>
+      <div><b>Shang-Chi</b><span>Simu Liu</span><p>A hero with the Ten Rings and a still-open connection to cosmic and mystical forces. His precise function remains unknown.</p></div>
     </div>
-  </section>
-
-  <section>
-    <div class="wrap reading">
-      <span class="secnum">02 · The New Avengers</span>
-      <h3>The scruffier outfit</h3>
-      <p>Yelena, Bucky, Walker, Red Guardian, Ghost and Sentry. A separate, scruffier outfit that has to work with the legacy team. The LEGO New Avengers Tower set (Doom, Yelena, Red Guardian, Bucky, Human Torch, Sentry) implies a tower battle or infiltration. <span class="tag t-reported">Reported</span></p>
-      <div class="grid g3">
-        <div class="card"><h4>Yelena Belova</h4><p>Emotional anchor of the New Avengers. Likely loses someone.</p></div>
-        <div class="card"><h4>Bucky Barnes</h4><p>Steve's oldest friend. The reunion is the emotional beat the trailers are selling.</p></div>
-        <div class="card"><h4>John Walker</h4><p>The compromised soldier. A mirror for the "unthinkable decision" theme.</p></div>
-        <div class="card"><h4>Red Guardian</h4><p>Comic relief with a real heart. Tower defender.</p></div>
-        <div class="card"><h4>Ghost</h4><p>Phasing specialist. Useful in a Sentinel fight.</p></div>
-        <div class="card"><h4>Sentry / Bob</h4><p>The most powerful and most unstable. Either the climax's ace or its disaster. The Void is unaddressed. <span class="tag t-unverified">Unverified</span></p></div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap reading">
-      <span class="secnum">03 · The Fantastic Four</span>
-      <h3>The family Doom knew</h3>
-      <p>Reed, Sue, Johnny and Ben. Sue's elegy for Victor establishes that they knew him before his fall. Reed addresses him as "Victor." <span class="tag t-confirmed">Confirmed</span> The FF are the film's intellectual and emotional core: Reed is Doom's rival, Sue is his lost-love echo, Johnny is the fire, Ben is the heart.</p>
-      <div class="grid g2">
-        <div class="card"><h4>Reed Richards</h4><p>The smartest man in the room after Doom. The film's intellectual spine. Likely interrogated by Doom in a Doomstadt prison. <span class="tag t-unverified">Unverified</span></p></div>
-        <div class="card"><h4>Sue Storm</h4><p>The narrator of Victor's tragedy. Possibly the green witch, or Doom's wife in a variant world. <span class="tag t-unverified">Unverified</span></p></div>
-        <div class="card"><h4>Johnny Storm</h4><p>Paired with the New Avengers in the LEGO set. The fire that fights Sentinels.</p></div>
-        <div class="card"><h4>Ben Grimm</h4><p>The heart. Present in the Quinjet set with Cyclops and Cap.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap reading">
-      <span class="secnum">04 · The X-Men</span>
-      <h3>The compromised survivors</h3>
-      <p>Patrick Stewart's final role. The Fox mutants arrive as hostile survivors of a world that has been committing genocide to survive. <span class="tag t-inference">Inference</span></p>
-      <div class="grid g3">
-        <div class="card"><h4>Professor X</h4><p>The moral conscience. Stewart's farewell performance. Likely dies or chooses to.</p></div>
-        <div class="card"><h4>Magneto</h4><p>The one who tears at Doom's mask. His arc is the question of whether power can be used for good.</p></div>
-        <div class="card"><h4>Cyclops</h4><p>The rallying voice. "To me, my X-Men." The LEGO set pairs him with Cap and the Thing.</p></div>
-        <div class="card"><h4>Beast</h4><p>The scientist who signs the order. The rationaliser of genocide.</p></div>
-        <div class="card"><h4>Nightcrawler / Mystique</h4><p>Stealth and infiltration. The LEGO Sentinel set pairs them with Doom.</p></div>
-        <div class="card"><h4>Gambit</h4><p>Channing Tatum's long-awaited role. Present in the Wakanda teaser and the final trailer.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap reading">
-      <span class="secnum">05 · The witches and the court</span>
-      <h3>Doom's magical infrastructure</h3>
-      <div class="grid g3">
-        <div class="card"><h4>Wanda / Scarlet Witch</h4><p>Resurrected by Doom. The red witch. His mirror and his most likely betrayer.</p></div>
-        <div class="card"><h4>Clea</h4><p>Most likely the purple witch. Strange's love interest from <em>Multiverse of Madness</em>.</p></div>
-        <div class="card"><h4>The green witch</h4><p>Open question: Cynthia, Valeria, Sylvie, or Sue. <span class="tag t-unverified">Unverified</span></p></div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap reading">
-      <span class="secnum">06 · Uncertain characters</span>
-      <h3>Who might appear, and what they would do</h3>
-      <div class="tablewrap">
-        <table>
-          <thead><tr><th>Character</th><th>Why uncertain</th><th>Most likely function</th></tr></thead>
-          <tbody>
-            <tr><td><b>Sentry / Bob</b></td><td>Confirmed in cast; power level makes him either the climax's ace or its disaster.</td><td>Holds the incursion; possibly becomes the Void.</td></tr>
-            <tr><td><b>Namor</b></td><td>Confirmed, but his agenda is opaque.</td><td>Advocates destroying the attacking Earth; reluctant ally.</td></tr>
-            <tr><td><b>Shang-Chi</b></td><td>Prominent in the trailer, no clear story function.</td><td>Ten Rings as a multiversal artefact; muscle in the final battle.</td></tr>
-            <tr><td><b>Strange / Captain Marvel</b></td><td>Heavily rumoured, neither announced.</td><td>Abducted or coerced by Doom; surprise third-act arrivals.</td></tr>
-            <tr><td><b>Kate Bishop / Cassie Lang</b></td><td>Confirmed in final trailer, wounded and dirty.</td><td>Young Avengers beat; tower defence; losses.</td></tr>
-            <tr><td><b>Monica Rambeau</b></td><td>Stranded on Earth-10005; not on the cast list.</td><td>Bridge between the X-Men world and the alliance.</td></tr>
-            <tr><td><b>America Chavez</b></td><td>Not announced.</td><td>Deus ex machina; or collected by Doom.</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap reading">
-      <span class="secnum">07 · Relationship map</span>
-      <h3>The key dynamics</h3>
-      <div class="grid g2">
-        <div class="card"><h4>Doom ↔ Steve</h4><p>The mirror: two men who stole a life, one of whom admits it. The film's moral centre.</p></div>
-        <div class="card"><h4>Doom ↔ Reed</h4><p>The rivalry that predates the MCU. The intellectual spine.</p></div>
-        <div class="card"><h4>Doom ↔ Wanda</h4><p>Two grieving parents. The coalition's fault line.</p></div>
-        <div class="card"><h4>Steve ↔ Bucky</h4><p>The emotional reunion the trailers are selling. A likely casualty.</p></div>
-        <div class="card"><h4>Thor ↔ Love</h4><p>The fatherhood theme's other half.</p></div>
-        <div class="card"><h4>Xavier ↔ Magneto</h4><p>The X-Men's last argument. Stewart's farewell.</p></div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="site-foot">
-  <div class="wrap">
-    <p><b>Project Doomsday.</b> Case File 003 — The Gathering. Evidence cut-off 9 December 2026.</p>
   </div>
-</footer>
+  <div class="roster-group">
+    <div class="roster-heading"><span>02</span><div><h3>The Fantastic Four</h3><p>Earth-828's family unit—and the group with the clearest reported personal history with Doom.</p></div></div>
+    <div class="roster-table">
+      <div><b>Reed Richards / Mister Fantastic</b><span>Pedro Pascal</span><p>Brilliant scientist and the centre of Doom's reported university history. Joe Russo says their bond is critical to the story. <a class="src" href="sources.html#s07" aria-label="Source S07">S07</a></p></div>
+      <div><b>Sue Storm / Invisible Woman</b><span>Vanessa Kirby</span><p>Often the family's stabilising force. Joe Russo says Sue is more cautious about Doom than Reed, whose history with Victor may create blind spots. <a class="src" href="sources.html#s07" aria-label="Source S07">S07</a></p></div>
+      <div><b>Johnny Storm / Human Torch</b><span>Joseph Quinn</span><p>Sue's brother and an impulsive member of the family, with a history of crossover appearances beyond Earth-828.</p></div>
+      <div><b>Ben Grimm / The Thing</b><span>Ebon Moss-Bachrach</span><p>Reed's oldest friend and the team's physical anchor. His loyalty is a counterweight to the Reed–Doom intellectual relationship.</p></div>
+    </div>
+  </div>
+  <div class="roster-group">
+    <div class="roster-heading"><span>03</span><div><h3>The returning X-Men</h3><p>Actors and characters from the Fox-era films return as a group. Feige calls the reunion a tribute to the original cast. <a class="src" href="sources.html#s20" aria-label="Source S20">S20</a></p></div></div>
+    <div class="roster-table">
+      <div><b>Charles Xavier / Professor X</b><span>Patrick Stewart</span><p>Founder and moral centre of the X-Men. Stewart died on 29 October 2026 after completing his filmed role; the current cast guide lists his return. <a class="src" href="sources.html#s02" aria-label="Source S02">S02</a> <a class="src" href="sources.html#s19" aria-label="Source S19">S19</a></p></div>
+      <div><b>Erik Lehnsherr / Magneto</b><span>Ian McKellen</span><p>Xavier's ideological counterpart. Their history gives the X-Men a political and personal conflict that can survive across timelines.</p></div>
+      <div><b>Scott Summers / Cyclops</b><span>James Marsden</span><p>A field leader whose return is highlighted by the official cast guide and final campaign.</p></div>
+      <div><b>Hank McCoy / Beast</b><span>Kelsey Grammer</span><p>The Beast seen in <i>The Marvels</i> post-credits scene connects the MCU to an X-Men-associated reality.</p></div>
+      <div><b>Kurt Wagner / Nightcrawler</b><span>Alan Cumming</span><p>A returning mutant whose teleportation and history broaden the ensemble beyond the original core.</p></div>
+      <div><b>Raven Darkholme / Mystique</b><span>Rebecca Romijn</span><p>A shape-shifter with a long history of divided loyalties and strategic deception.</p></div>
+      <div><b>Remy LeBeau / Gambit</b><span>Channing Tatum</span><p>Returns after his appearance in <i>Deadpool &amp; Wolverine</i>, bringing another thread of the Fox continuity.</p></div>
+    </div>
+  </div>
+</section>
+<section class="section-block">
+  <div class="section-heading"><div><span class="eyebrow">THE NEW AVENGERS AND WAKANDA</span><h2>Two groups with different reasons to enter the crisis.</h2></div></div>
+  <div class="two-column">
+    <article class="roster-panel"><h3>The New Avengers</h3><p class="muted">Established in <i>Thunderbolts*</i>; now listed as the New Avengers in the Disney+ cast guide. <a class="src" href="sources.html#s02" aria-label="Source S02">S02</a></p><ul class="name-list"><li><b>Yelena Belova</b><span>Florence Pugh</span></li><li><b>Bucky Barnes</b><span>Sebastian Stan</span></li><li><b>John Walker / U.S. Agent</b><span>Wyatt Russell</span></li><li><b>Alexei Shostakov / Red Guardian</b><span>David Harbour</span></li><li><b>Ava Starr / Ghost</b><span>Hannah John-Kamen</span></li><li><b>Bob Reynolds / Sentry</b><span>Lewis Pullman</span></li></ul><p>The team's distrust and unstable history make it a different kind of alliance from Steve's original Avengers.</p></article>
+    <article class="roster-panel"><h3>Wakanda</h3><p class="muted">A nation enters the story through its current leadership. <a class="src" href="sources.html#s02" aria-label="Source S02">S02</a></p><ul class="name-list"><li><b>Shuri / Black Panther</b><span>Letitia Wright</span></li><li><b>M’Baku</b><span>Winston Duke</span></li></ul><p>Wakanda brings scientific capacity, political sovereignty and military resources. The film's official synopsis does not yet specify the terms of its alliance.</p></article>
+  </div>
+</section>
+<section class="section-block">
+  <div class="section-heading"><div><span class="eyebrow">OTHER RETURNING CHARACTERS</span><h2>Connections beyond the main teams.</h2></div></div>
+  <div class="supporting-grid">
+    <article><b>Loki</b><span>Tom Hiddleston</span><p>His relationship to the branching timelines makes him an important multiversal figure, though his current story position is not explained by the public Doomsday synopsis.</p></article>
+    <article><b>Peggy Carter</b><span>Hayley Atwell</span><p>Her return is tied to the extra Steve/Loki scene. The story's treatment of Steve's branch life remains a central question.</p></article>
+    <article><b>Joaquin Torres / Falcon</b><span>Danny Ramirez</span><p>The current Falcon and a member of the next generation of MCU heroes.</p></article>
+    <article><b>Cassie Lang</b><span>Kathryn Newton</span><p>Scott Lang's daughter, with experience of the Quantum Realm.</p></article>
+    <article><b>Namor</b><span>Tenoch Huerta Mejía</span><p>Wakanda's uneasy ally and ruler of Talokan. His interests may not always align with surface-world heroes.</p></article>
+    <article><b>Namora</b><span>Mabel Cadena</span><p>Namor's trusted ally and a representative of Talokan's interests.</p></article>
+    <article><b>Kate Bishop</b><span>Hailee Steinfeld</span><p>EW reports Steinfeld's return as Kate, and Disney's UK event materials include Steinfeld among the cast. Her exact story role is not described in the Disney+ guide. <a class="src" href="sources.html#s11" aria-label="Source S11">S11</a></p></article>
+    <article><b>Alex Livinalli</b><span>Alex Livinalli</span><p>Included in UK press-kit cast materials; a specific character identity is not assigned in the official character guide. <a class="src" href="sources.html#s23" aria-label="Source S23">S23</a></p></article>
+  </div>
+</section>
+<section class="section-block">
+  <div class="section-heading"><div><span class="eyebrow">THE ANOMALIES</span><h2>Important names that are not simply “another cast member”.</h2></div></div>
+  <div class="boundary-grid">
+    <div class="boundary yes"><h3>What the added scenes tell us</h3><ul><li>Bruce Banner is collected by Doom in <i>Endgame Encore</i> bonus material.</li><li>Doctor Strange says Doom has taken Carol Danvers and tried to take him.</li><li>Wanda is found by Doom in the <i>VisionQuest</i> post-credits scene.</li></ul></div>
+    <div class="boundary no"><h3>What they do not tell us</h3><ul><li>They do not reveal the complete Doomsday cast or every appearance.</li><li>Being targeted does not establish that a character joins Doom's side.</li><li>A tie-in scene does not reveal the character's full screen time or arc.</li><li>Neither Doctor Strange nor Captain Marvel appears in the current Disney+ character list.</li></ul></div>
+  </div>
+</section>
+<section class="section-block conclusion"><span class="eyebrow">ASSESSMENT</span><h2>The unexpected combination is the point.</h2><p>Reed and Doom's former friendship, the original Avengers' accumulated history, the X-Men's decades of continuity and the New Avengers' uneasy alliance give the story several different kinds of tension. The most interesting crossover may not be a fight between teams; it may be a conflict between people who define survival, duty and the right to keep a life in different ways.</p></section>
 
-<script>
-  (function(){
-    var btn=document.querySelector('.nav-toggle');
-    if(btn) btn.addEventListener('click',function(){document.querySelector('.nav-links').classList.toggle('open');});
-  })();
-</script>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div><span class="eyebrow">PROJECT DOOMSDAY · OPEN ARCHIVE</span><p>Evidence first. Interpretation second. Prediction last.</p></div>
+    <div class="footer-right"><a href="index.html">Return to command centre</a><span>Last audited: 9 December 2026</span></div>
+  </div>
+  <p class="disclaimer">Unofficial fan research. Not affiliated with Marvel Studios, Disney or Marvel Comics. Film story predictions are explicitly labelled and may be wrong.</p>
+</footer>
 </body>
 </html>

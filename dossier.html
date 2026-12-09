@@ -1,212 +1,121 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Dossier — Project Doomsday</title>
-<link rel="stylesheet" href="styles.css">
+<meta name="theme-color" content="#090d0b">
+<meta name="description" content="Project Doomsday — an evidence-led investigative archive into Marvel Studios' Avengers: Doomsday.">
+<title>The Dossier · Project Doomsday</title>
+<link rel="preconnect" href="https://cdn.marvel.com">
+<link rel="stylesheet" href="assets/site.css">
+<script defer src="assets/site.js"></script>
 </head>
 <body>
-
-<nav class="site-nav">
-  <div class="bar">
-    <a class="brand" href="index.html"><span class="glyph">PD</span> Project Doomsday <span class="sub">Archive</span></a>
-    <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')" aria-label="Menu">☰</button>
-    <div class="nav-links">
-      <a href="index.html">Command Centre</a>
-      <a href="dossier.html" class="active">Dossier</a>
-      <a href="architect.html">The Architect</a>
-      <a href="multiverse.html">Multiverse</a>
-      <a href="gathering.html">Gathering</a>
-      <a href="evidence.html">Evidence Room</a>
-      <a href="comics.html">Comics</a>
-      <a href="theories.html">Theories</a>
-      <a href="reconstruction.html">Reconstruction</a>
-      <a href="sources.html">Sources</a>
-    </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="masthead">
+    <a class="identity" href="index.html" aria-label="Project Doomsday command centre">
+      <span class="sigil" aria-hidden="true">D</span>
+      <span class="identity-text"><b>PROJECT DOOMSDAY</b><small>Multiversal intelligence archive</small></span>
+    </a>
+    <div class="mast-meta"><span>ARCHIVE / 2026</span><span class="live-dot"></span><span>RESEARCH CUT-OFF · 09 DEC 2026</span></div>
   </div>
-</nav>
-
-<header class="page-head">
-  <div class="wrap">
-    <div class="crumb"><a href="index.html">Command Centre</a> · The Dossier</div>
-    <span class="secnum">Case File 000 · Everything we know</span>
-    <h2 class="sec">The evidence index</h2>
-    <p class="lede">Every important claim, classified, sourced and dated. The distinction between a confirmed fact and a plausible inference is the whole point of this archive.</p>
-  </div>
+  <nav class="primary-nav" aria-label="Main navigation"><a href="index.html" ><span>00</span>Command centre</a><a href="dossier.html" aria-current="page"><span>01</span>The dossier</a><a href="architect.html" ><span>02</span>The architect</a><a href="multiverse.html" ><span>03</span>The multiverse</a><a href="gathering.html" ><span>04</span>The gathering</a><a href="evidence.html" ><span>05</span>Evidence room</a><a href="comics.html" ><span>06</span>Comic archive</a><a href="theories.html" ><span>07</span>Theories</a><a href="reconstruction.html" ><span>08</span>Final reconstruction</a><a href="sources.html" ><span>09</span>Source registry</a></nav>
 </header>
+<main id="main" class="page-wrap">
 
-<main>
-  <section>
-    <div class="wrap">
-      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px">
-        <input id="q" type="search" placeholder="Search claims, sources, characters…" style="flex:1;min-width:220px;padding:10px 12px;border-radius:8px;border:1px solid var(--line2);background:var(--panel);color:var(--ink);font-size:14px">
-        <div class="filter-row" style="display:flex;flex-wrap:wrap;gap:6px">
-          <button class="pill" data-filter="all" style="cursor:pointer">All</button>
-          <button class="pill" data-filter="confirmed" style="cursor:pointer">Confirmed</button>
-          <button class="pill" data-filter="corroborated" style="cursor:pointer">Corroborated</button>
-          <button class="pill" data-filter="reported" style="cursor:pointer">Reported</button>
-          <button class="pill" data-filter="unverified" style="cursor:pointer">Unverified</button>
-          <button class="pill" data-filter="inference" style="cursor:pointer">Inference</button>
-        </div>
-      </div>
-
-      <div id="groups">
-
-        <!-- CONFIRMED -->
-        <div class="evidence-group" data-group="confirmed">
-          <h3>Confirmed <span class="tag t-confirmed">Confirmed</span></h3>
-          <p class="small muted">Established by official Marvel/Disney material or directly observable in released footage.</p>
-          <div class="tablewrap">
-            <table class="ev-table">
-              <thead><tr><th>Claim</th><th>Source</th><th>Date</th><th>Reliability</th></tr></thead>
-              <tbody>
-                <tr data-class="confirmed"><td>Doom rules Latveria on Earth-828; is a sorcerer and a scientist; met the infant Franklin in the <em>First Steps</em> mid-credits</td><td>LA Times; Marvel.com</td><td class="num">Jul 2025</td><td>Official</td></tr>
-                <tr data-class="confirmed"><td>Loki relocates Steve and Peggy to a new universe and leaves a TVA card</td><td><em>Endgame Encore</em>; EW</td><td class="num">25 Sep 2026</td><td>On screen</td></tr>
-                <tr data-class="confirmed"><td>Doom abducts Bruce Banner: "I am here to collect you"</td><td><em>Endgame Encore</em>; TheWrap</td><td class="num">25 Sep 2026</td><td>On screen</td></tr>
-                <tr data-class="confirmed"><td>TVA watches Earth-10005 and Earth-1127 collide; both fire missiles; thousands of universes then die</td><td><em>Endgame Encore</em>; EW</td><td class="num">25 Sep 2026</td><td>On screen</td></tr>
-                <tr data-class="confirmed"><td>Doom resurrects Wanda: "Scarlet Witch, awaken. Your power will be mine."</td><td><em>VisionQuest</em> finale; Variety</td><td class="num">10 Nov 2026</td><td>On screen</td></tr>
-                <tr data-class="confirmed"><td>Steve has a teenage son who did not know he was a superhero; the FF recruit Steve; Steve wields Mjolnir</td><td>Final trailer; ABC</td><td class="num">23 Nov 2026</td><td>On screen</td></tr>
-                <tr data-class="confirmed"><td>Doom raises Sentinels in the X-Men's world; Cyclops says "To me, my X-Men"</td><td>CCXP footage</td><td class="num">3 Dec 2026</td><td>Shown publicly</td></tr>
-                <tr data-class="confirmed"><td>Doom overpowers Thor with green magic; Reed: "Did you do this, Victor?"; Doom: "There is a greater plan."</td><td>GMA clip; 9to5Marvel</td><td class="num">4 Dec 2026</td><td>Official footage</td></tr>
-                <tr data-class="confirmed"><td>Patrick Stewart died 28 Oct 2026; Doomsday is his final on-screen role</td><td>Marvel; Reuters; AP; Variety</td><td class="num">29 Oct 2026</td><td>Confirmed</td></tr>
-                <tr data-class="confirmed"><td><em>Secret Wars</em> opens 17 Dec 2027; Russos direct; filming begins 6 Jan 2027</td><td>Marvel; D'Esposito via 9to5Marvel</td><td class="num">7 Dec 2026</td><td>Official</td></tr>
-                <tr data-class="confirmed"><td>Feige: Battleworld is "this singular planet where our movie Secret Wars takes place"</td><td>EW via ScreenRant</td><td class="num">25 Nov 2026</td><td>Direct quote</td></tr>
-                <tr data-class="confirmed"><td>Runtime 151 min; PG-13; BBFC 12A; India UA 13+ with no cuts</td><td>BBFC; CBFC via 9to5Marvel</td><td class="num">3 & 8 Dec 2026</td><td>Official</td></tr>
-                <tr data-class="confirmed"><td>Sandra Hüller has a cameo in an undisclosed role</td><td>THR</td><td class="num">23 Oct 2026</td><td>Trade</td></tr>
-                <tr data-class="confirmed"><td>Cast includes Downey, Evans, Hemsworth, Pascal, Kirby, McKellen, Stewart, Hiddleston, Steinfeld and 20+ others</td><td>Marvel cast list</td><td class="num">26 Mar 2025</td><td>Official</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <!-- CORROBORATED -->
-        <div class="evidence-group" data-group="corroborated">
-          <h3>Corroborated <span class="tag t-corroborated">Corroborated</span></h3>
-          <p class="small muted">Supported by multiple credible independent sources, not officially established.</p>
-          <div class="tablewrap">
-            <table class="ev-table">
-              <thead><tr><th>Claim</th><th>Source</th><th>Date</th><th>Reliability</th></tr></thead>
-              <tbody>
-                <tr data-class="corroborated"><td>Doom has lost a child</td><td>Joe Russo to CultureSlate; Sue's elegy in the special look</td><td class="num">13 Nov 2026</td><td>High</td></tr>
-                <tr data-class="corroborated"><td>Doom is Gothic, uses dark magic, "not above selling his soul," says "Hell answers to me"</td><td>Joe Russo to Empire</td><td class="num">11 Nov 2026</td><td>High</td></tr>
-                <tr data-class="corroborated"><td>The film is not an <em>Infinity War</em>-style cliffhanger</td><td>Anthony Russo to SFX via The Direct</td><td class="num">Nov 2026</td><td>High</td></tr>
-                <tr data-class="corroborated"><td>The film opens at full speed on "the highest stakes you could possibly imagine"</td><td>Joe Russo to SFX via 9to5Marvel</td><td class="num">Dec 2026</td><td>High</td></tr>
-                <tr data-class="corroborated"><td>Doom had a personal, affectionate history with Reed and Sue before his fall</td><td>Special look: Sue's elegy; Reed addresses him as "Victor"</td><td class="num">15 Aug 2026</td><td>On screen</td></tr>
-                <tr data-class="corroborated"><td>Doom lost "everything he loved" — a wife and child implied by a tapestry and a memorial</td><td>Special look tapestry; 27 Nov TV spot; ComicBook.com reading</td><td class="num">Aug–Nov 2026</td><td>High for loss</td></tr>
-                <tr data-class="corroborated"><td>Three colour-coded Latverian witches serve Doom</td><td>Posters, final trailer, SDCC robes</td><td class="num">Oct 2026</td><td>High</td></tr>
-                <tr data-class="corroborated"><td>Five teams "put aside their suspicions of each other" to face the threat</td><td>Official tie-in visual dictionary via GamesRadar</td><td class="num">2026</td><td>Licensed</td></tr>
-                <tr data-class="corroborated"><td>The film is set in 2029, months after <em>Brave New World</em></td><td>Anthony Mackie to SYFY</td><td class="num">29 Oct 2026</td><td>Medium-high</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <!-- REPORTED -->
-        <div class="evidence-group" data-group="reported">
-          <h3>Reported <span class="tag t-reported">Reported</span></h3>
-          <p class="small muted">Published by a recognisable journalist or outlet, not independently established.</p>
-          <div class="tablewrap">
-            <table class="ev-table">
-              <thead><tr><th>Claim</th><th>Source</th><th>Date</th><th>Reliability</th></tr></thead>
-              <tbody>
-                <tr data-class="reported"><td>Doom is collecting powerful beings and relics; his interest extends beyond Banner</td><td>Joe Russo to SFX via 9to5Marvel</td><td class="num">Dec 2026</td><td>High</td></tr>
-                <tr data-class="reported"><td>Doom wears the mask "the whole time"</td><td>Chris Evans to Korea Times</td><td class="num">7 Dec 2026</td><td>Reported</td></tr>
-                <tr data-class="reported"><td>Doom is "much more ego-driven than Thanos"</td><td>Anthony Russo to Empire</td><td class="num">Nov 2026</td><td>Direct quote</td></tr>
-                <tr data-class="reported"><td>Feige: if you want spoilers, "go look at the comics"</td><td>Feige via ScreenRant</td><td class="num">25 Nov 2026</td><td>Direct quote</td></tr>
-                <tr data-class="reported"><td>Sandra Hüller cameo, possibly a witch or Doom's mother</td><td>THR</td><td class="num">23 Oct 2026</td><td>Confirmed cameo; role unknown</td></tr>
-                <tr data-class="reported"><td>Steve is in civilian clothing; "just a regular guy trying as hard as he can to do the right thing"</td><td>Chris Evans, Seoul press conference</td><td class="num">7 Dec 2026</td><td>Direct quote</td></tr>
-                <tr data-class="reported"><td>Thor is a "more mature, stoic" leader and father</td><td>Chris Hemsworth, Seoul</td><td class="num">7 Dec 2026</td><td>Direct quote</td></tr>
-                <tr data-class="reported"><td>Doom abducts Captain Marvel (Larson's "Team Doom" story; <em>BND</em> scene naming her)</td><td>Multiple scoopers</td><td class="num">2026</td><td>5/10</td></tr>
-                <tr data-class="reported"><td>Doctor Strange backs Doom, willingly or under control</td><td>Scooper consensus; leaked <em>BND</em> scene</td><td class="num">2026</td><td>4/10 alliance; 6/10 target</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <!-- UNVERIFIED -->
-        <div class="evidence-group" data-group="unverified">
-          <h3>Unverified <span class="tag t-unverified">Unverified</span></h3>
-          <p class="small muted">Leaks, anonymous claims and rumours with uncertain reliability. Scored, never assumed.</p>
-          <div class="tablewrap">
-            <table class="ev-table">
-              <thead><tr><th>Claim</th><th>Origin</th><th>Date</th><th>Score</th></tr></thead>
-              <tbody>
-                <tr data-class="unverified"><td>Opening: Wolverine and Deadpool fight Tobey Maguire's Spider-Man; a bomb destroys his Earth</td><td>Daniel Richtman (Patreon); dborn1</td><td class="num">Jun 2026</td><td>5/10</td></tr>
-                <tr data-class="unverified"><td>Doom's wife is Valeria; his son is Malachi; both dead</td><td>Hablemos de cine; memorial reading</td><td class="num">Oct–Nov 2026</td><td>Names 4/10; dead family 8/10</td></tr>
-                <tr data-class="unverified"><td>Doom's wife was a Sue Storm variant; Steve's arrival in Earth-828 caused the accident that killed her and their son and scarred Doom</td><td>MyTimeToShineHello; Reddit test-screening comment; dborn1</td><td class="num">Jan 2026</td><td>6/10</td></tr>
-                <tr data-class="unverified"><td>Doom is from the 31st century and ruled Latveria with "Sue Von Doom" and children Franklin and Valeria</td><td>ComicBook.com leak round-up</td><td class="num">22 Jul 2026</td><td>3/10</td></tr>
-                <tr data-class="unverified"><td>Loki is killed by Doom, who takes his power</td><td>Multiple scoopers; Polymarket ~88%</td><td class="num">2026</td><td>5/10 death; 2/10 "rips out spine"</td></tr>
-                <tr data-class="unverified"><td>Doom lets the incursions run to rebuild reality as Battleworld</td><td>Leak synthesis; Feige's comic pointers</td><td class="num">2026</td><td>7/10 as endgame</td></tr>
-                <tr data-class="unverified"><td>Captain Marvel appears, abducted</td><td>Brie Larson "Team Doom" story; <em>BND</em> scene</td><td class="num">2026</td><td>5/10</td></tr>
-                <tr data-class="unverified"><td>Sentry physically holds back the incursion in the climax</td><td>"Full story leak"</td><td class="num">2026</td><td>4/10</td></tr>
-                <tr data-class="unverified"><td>Doom has Eternity chained above his altar and plans to sacrifice it</td><td>4chan "preview screening" post</td><td class="num">29 Nov 2026</td><td>2/10</td></tr>
-                <tr data-class="unverified"><td>Council of Reeds appears, with Ioan Gruffudd, Miles Teller and John Krasinski cameos</td><td>Reddit "final plot" post</td><td class="num">Aug 2026</td><td>3/10</td></tr>
-                <tr data-class="unverified"><td>The film is structured as flashbacks from an already-victorious Battleworld</td><td>Reddit "final plot" post</td><td class="num">Aug 2026</td><td>3/10</td></tr>
-                <tr data-class="unverified"><td>Two post-credits scenes teasing <em>Secret Wars</em></td><td>Scooper claims; Richtman says one important stinger</td><td class="num">2026</td><td>4/10</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <!-- INFERENCE -->
-        <div class="evidence-group" data-group="inference">
-          <h3>Inference <span class="tag t-inference">Inference</span></h3>
-          <p class="small muted">Conclusions derived from established evidence through reasoning. Each is argued and scored.</p>
-          <div class="tablewrap">
-            <table class="ev-table">
-              <thead><tr><th>Claim</th><th>Reasoning</th><th>Confidence</th></tr></thead>
-              <tbody>
-                <tr data-class="inference"><td>"Stolen lives" is an indictment of the heroes' second chances</td><td>The line plays over heroes with their children; the MCU has spent a decade resurrecting people.</td><td>70%</td></tr>
-                <tr data-class="inference"><td>The X-Men have been committing multiversal genocide to survive</td><td>Canon TVA scene: both universes fire missiles at each other.</td><td>60%</td></tr>
-                <tr data-class="inference"><td>Doom's collection is a reality-rebuilding kit</td><td>People as pens, objects as ink; scavenger-king, not creator.</td><td>65%</td></tr>
-                <tr data-class="inference"><td>The film ends with the multiverse collapsing/merging</td><td>Russo rules out cliffhanger; Feige points to "this singular planet."</td><td>60%</td></tr>
-                <tr data-class="inference"><td>Steve's son is Chekhov's child — taken, killed, or metaphysically significant</td><td>Cast, named, given a scene, used as the backdrop for Doom's accusation.</td><td>55%</td></tr>
-                <tr data-class="inference"><td>Loki is the linchpin; his removal makes the collapse unstoppable</td><td>He holds the timelines; Doom collects everyone who could stop the collapse.</td><td>55%</td></tr>
-                <tr data-class="inference"><td>Wanda is Doom's mirror and his most likely betrayer</td><td>Both are grieving parents; he offers her a world where her children exist.</td><td>45%</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="site-foot">
-  <div class="wrap">
-    <p><b>Project Doomsday.</b> Evidence cut-off 9 December 2026. Every claim above is labelled by its evidentiary status.</p>
+<header class="page-heading">
+  <p class="eyebrow">FILE 01 · THE DOSSIER</p><h1>Everything we can <em>actually say.</em></h1>
+  <p>A searchable evidence ledger of official material, released bonus scenes, on-record reporting, and claims that remain unverified. A status describes the claim's support—not whether it makes a good theory.</p>
+</header>
+<section class="section-block method-note">
+  <div class="section-heading"><div><span class="eyebrow">CLASSIFICATION STANDARD</span><h2>Six labels. No silent upgrades.</h2></div></div>
+  <div class="classification-grid">
+    <div><span class="tag confirmed">Confirmed</span><p>Official Marvel/Disney material or directly observable released footage. Where relevant, the wording identifies what is confirmed: for example, that a character says something.</p></div>
+    <div><span class="tag corroborated">Corroborated</span><p>Supported by multiple credible independent sources, but not expressly established by the studio.</p></div>
+    <div><span class="tag reported">Reported</span><p>Published by a recognised outlet or based on a named creator's interview, without independent establishment.</p></div>
+    <div><span class="tag unverified">Unverified</span><p>Anonymous leaks, single-source claims or rumours with no reliable independent confirmation.</p></div>
+    <div><span class="tag inference">Inference</span><p>A reasoned conclusion from evidence. It can be strong without becoming a fact.</p></div>
+    <div><span class="tag speculation">Speculation</span><p>A plausible possibility that reaches beyond what the evidence establishes.</p></div>
   </div>
-</footer>
+</section>
+<section class="section-block">
+  <div class="section-heading"><div><span class="eyebrow">EVIDENCE INDEX</span><h2>Search and filter the record.</h2></div><p class="section-intro">Try “Reed”, “Wanda”, “Earth-828” or a classification label.</p></div>
+  <div class="filter-bar" id="evidence-filters">
+    <label>Search evidence<input id="evidence-query" type="search" placeholder="Search a person, event, claim…" autocomplete="off"></label>
+    <label>Classification<select id="evidence-status"><option value="all">All classifications</option><option value="confirmed">Confirmed</option><option value="corroborated">Corroborated</option><option value="reported">Reported</option><option value="unverified">Unverified</option><option value="inference">Inference</option><option value="speculation">Speculation</option></select></label>
+    <p id="evidence-count" aria-live="polite">Showing all evidence items</p>
+  </div>
+  <div class="evidence-list" id="evidence-list">
+    <article class="evidence-item" data-status="confirmed" data-search="official premise synopsis three universes collision existential threat release date">
+      <div class="evidence-code">E-001</div><div class="evidence-main"><div class="evidence-top"><span class="tag confirmed">Confirmed</span><span>Official synopsis</span></div><h3>Three distinct universes are on a collision course.</h3><p>Disney's public synopsis establishes three universes and an existential threat. It does not name all three realities or explain the mechanism.</p><p class="source-line">Source: Disney Movies film page · current page, accessed 9 Dec 2026. <a class="src" href="sources.html#s01" aria-label="Source S01">S01</a></p></div>
+    </article>
+    <article class="evidence-item" data-status="confirmed" data-search="release date December 18 2026 US December 16 UK">
+      <div class="evidence-code">E-002</div><div class="evidence-main"><div class="evidence-top"><span class="tag confirmed">Confirmed</span><span>Release status</span></div><h3>The film is still unreleased as of the research cut-off.</h3><p>The US page lists 18 December 2026; UK press material lists 16 December. Release dates differ by territory.</p><p class="source-line">Sources: Disney Movies and Disney UK Press. <a class="src" href="sources.html#s01" aria-label="Source S01">S01</a> <a class="src" href="sources.html#s23" aria-label="Source S23">S23</a></p></div>
+    </article>
+    <article class="evidence-item" data-status="confirmed" data-search="Robert Downey Jr Victor von Doom Doctor Doom identity">
+      <div class="evidence-code">E-003</div><div class="evidence-main"><div class="evidence-top"><span class="tag confirmed">Confirmed</span><span>Official cast identity</span></div><h3>Robert Downey Jr. is credited as Victor von Doom / Doctor Doom.</h3><p>The current Disney+ cast guide names Victor von Doom. It does not describe him as Tony Stark or as a Stark variant.</p><p class="source-line">Sources: Disney+ cast guide and official cast announcement. <a class="src" href="sources.html#s02" aria-label="Source S02">S02</a> <a class="src" href="sources.html#s03" aria-label="Source S03">S03</a></p></div>
+    </article>
+    <article class="evidence-item" data-status="reported" data-search="Reed Richards Victor von Doom university friends respect friendship">
+      <div class="evidence-code">E-004</div><div class="evidence-main"><div class="evidence-top"><span class="tag reported">Reported</span><span>Creator interview</span></div><h3>Doom and Reed were close friends at university.</h3><p>Joe Russo says their mutual love and respect is critical to the story. This gives their conflict a personal history, not merely a rivalry between two brilliant men.</p><p class="source-line">Source: Entertainment Weekly cover interview. <a class="src" href="sources.html#s07" aria-label="Source S07">S07</a></p></div>
+    </article>
+    <article class="evidence-item" data-status="reported" data-search="Doom lost child grieving father trauma wife son child identity">
+      <div class="evidence-code">E-005</div><div class="evidence-main"><div class="evidence-top"><span class="tag reported">Reported</span><span>Creator interview</span></div><h3>Joe Russo says Doom has lost a child.</h3><p>The statement establishes a parental loss in this adaptation. It does not identify the child, say that the child was a son, name a spouse, describe the circumstances, or implicate Steve Rogers.</p><p class="source-line">Source: Nerdist coverage of Joe Russo's Empire interview. <a class="src" href="sources.html#s13" aria-label="Source S13">S13</a></p></div>
+    </article>
+    <article class="evidence-item" data-status="confirmed" data-search="Doctor Strange says Doom triggered incursions people stopping them Bruce Banner Captain Marvel">
+      <div class="evidence-code">E-006</div><div class="evidence-main"><div class="evidence-top"><span class="tag confirmed">Confirmed dialogue</span><span>Released extended-cut scene</span></div><h3>Doctor Strange identifies Doom as the one who triggered the incursions.</h3><p>In the <i>Brand New Day</i> extended-cut post-credits scene, Strange tells Wong that Doom is taking people capable of stopping the incursions. This confirms what Strange says, not an omniscient account of Doom's full plan.</p><p class="source-line">Sources: Entertainment Weekly and Variety, 4–5 Dec 2026. <a class="src" href="sources.html#s11" aria-label="Source S11">S11</a> <a class="src" href="sources.html#s12" aria-label="Source S12">S12</a></p></div>
+    </article>
+    <article class="evidence-item" data-status="confirmed" data-search="Doctor Strange Bruce Banner Captain Marvel targets kidnapped taken Doom Sanctum">
+      <div class="evidence-code">E-007</div><div class="evidence-main"><div class="evidence-top"><span class="tag confirmed">Confirmed dialogue</span><span>Released extended-cut scene</span></div><h3>Banner and Captain Marvel are named among Doom's targets; Strange is attacked.</h3><p>Strange says Doom has taken Bruce Banner and Carol Danvers and tried to take him too. A green portal breaches the Sanctum as the scene ends. This is stronger than anonymous cast speculation, but it is still a scene attached to another film's extended cut.</p><p class="source-line">Source: Entertainment Weekly scene description. <a class="src" href="sources.html#s11" aria-label="Source S11">S11</a></p></div>
+    </article>
+    <article class="evidence-item" data-status="confirmed" data-search="Wanda Maximoff Scarlet Witch Wundagore VisionQuest post credits Doom awaken power">
+      <div class="evidence-code">E-008</div><div class="evidence-main"><div class="evidence-top"><span class="tag confirmed">Confirmed scene</span><span>Released post-credits scene</span></div><h3>Doom finds Wanda beneath Wundagore and calls her back.</h3><p>The scene shows Doom moving the rubble and saying, “Scarlet Witch, awaken. Your power will be mine.” It strongly signals Wanda's return; it does not reveal whether she cooperates or what Doom intends to do with her.</p><p class="source-line">Source: Entertainment Weekly, 10 Nov 2026. <a class="src" href="sources.html#s10" aria-label="Source S10">S10</a></p></div>
+    </article>
+    <article class="evidence-item" data-status="confirmed" data-search="Endgame Encore Loki Steve Peggy Bruce Banner TVA incursion mask forging bonus scenes">
+      <div class="evidence-code">E-009</div><div class="evidence-main"><div class="evidence-top"><span class="tag confirmed">Confirmed bonus material</span><span>Endgame Encore re-release</span></div><h3><i>Endgame Encore</i> added bridge scenes outside the original film.</h3><p>The bonus material includes Loki visiting Steve and Peggy, Doom collecting Banner, a TVA observation of an incursion, and an image of a Doom-like mask being made. The figure in the mask sequence should not be identified beyond what the footage establishes.</p><p class="source-line">Sources: GamesRadar scene guide and director follow-up. <a class="src" href="sources.html#s08" aria-label="Source S08">S08</a> <a class="src" href="sources.html#s09" aria-label="Source S09">S09</a></p></div>
+    </article>
+    <article class="evidence-item" data-status="confirmed" data-search="Endgame Encore not included in Avengers Doomsday film opening sequence">
+      <div class="evidence-code">E-010</div><div class="evidence-main"><div class="evidence-top"><span class="tag confirmed">Confirmed distinction</span><span>Director clarification</span></div><h3>The Encore scenes are not the film's opening sequence.</h3><p>Joe Russo described the re-release additions as bridge material and clues, not scenes that will simply reappear in <i>Doomsday</i>. The previous draft's claim that they establish the film's opening condition was too strong.</p><p class="source-line">Source: GamesRadar report on Russo's clarification. <a class="src" href="sources.html#s09" aria-label="Source S09">S09</a></p></div>
+    </article>
+    <article class="evidence-item" data-status="confirmed" data-search="Earth 828 Fantastic Four First Steps alternate universe Matt Shakman">
+      <div class="evidence-code">E-011</div><div class="evidence-main"><div class="evidence-top"><span class="tag confirmed">Confirmed</span><span>Official production material</span></div><h3>The Fantastic Four's world is Earth-828.</h3><p>Disney's production feature explicitly identifies the retro-futuristic Fantastic Four setting as Earth-828. This does not prove Doom originates there.</p><p class="source-line">Source: The Walt Disney Company, 24 Jul 2025. <a class="src" href="sources.html#s06" aria-label="Source S06">S06</a></p></div>
+    </article>
+    <article class="evidence-item" data-status="confirmed" data-search="Patrick Stewart Professor X X-Men final performance death October 2026">
+      <div class="evidence-code">E-012</div><div class="evidence-main"><div class="evidence-top"><span class="tag confirmed">Confirmed</span><span>Cast record and public reporting</span></div><h3>Patrick Stewart's Professor X return was filmed before his death.</h3><p>Disney's cast guide lists Stewart as Charles Xavier. Reuters reported his death on 29 October 2026; Feige later described the returning original X-Men cast as an emotional tribute. The archive distinguishes the actor's passing from the character's role in the film.</p><p class="source-line">Sources: Disney+ cast guide, Reuters and Korea JoongAng Daily. <a class="src" href="sources.html#s02" aria-label="Source S02">S02</a> <a class="src" href="sources.html#s19" aria-label="Source S19">S19</a> <a class="src" href="sources.html#s20" aria-label="Source S20">S20</a></p></div>
+    </article>
+    <article class="evidence-item" data-status="confirmed" data-search="151 minutes Australian classification M runtime United States rating not yet rated">
+      <div class="evidence-code">E-013</div><div class="evidence-main"><div class="evidence-top"><span class="tag confirmed">Confirmed</span><span>Territory-specific classification</span></div><h3>The Australian record lists 151 minutes and M.</h3><p>That is an Australian classification, not a universal age rating. Disney's US page still says “Not Yet Rated” at the cut-off.</p><p class="source-line">Sources: Australian Classification and Disney Movies. <a class="src" href="sources.html#s22" aria-label="Source S22">S22</a> <a class="src" href="sources.html#s01" aria-label="Source S01">S01</a></p></div>
+    </article>
+    <article class="evidence-item" data-status="reported" data-search="Secret Wars Battleworld singular planet Feige interview Hickman">
+      <div class="evidence-code">E-014</div><div class="evidence-main"><div class="evidence-top"><span class="tag reported">Reported</span><span>Feige interview</span></div><h3><i>Secret Wars</i> is described as taking place on a singular planet.</h3><p>Feige says the characters, settings and worlds exist within a singular planet and points fans toward the comics. GamesRadar calls this Battleworld. It strongly supports that setting for the sequel, not an exact <i>Doomsday</i> ending.</p><p class="source-line">Source: GamesRadar interview coverage. <a class="src" href="sources.html#s14" aria-label="Source S14">S14</a></p></div>
+    </article>
+    <article class="evidence-item" data-status="reported" data-search="Thor mature stoic leadership fatherhood Chris Hemsworth Seoul press conference">
+      <div class="evidence-code">E-015</div><div class="evidence-main"><div class="evidence-top"><span class="tag reported">Reported</span><span>Actor interview</span></div><h3>Hemsworth describes a more mature, stoic Thor with a leadership role.</h3><p>At the Seoul press conference, Hemsworth connected Thor's evolution to fatherhood and the need to lead. It offers a character lens, not a plot synopsis.</p><p class="source-line">Source: Yonhap, 7 Dec 2026. <a class="src" href="sources.html#s21" aria-label="Source S21">S21</a></p></div>
+    </article>
+    <article class="evidence-item" data-status="unverified" data-search="Steve Rogers caused Doom wife son child death Earth 828 accident">
+      <div class="evidence-code">E-016</div><div class="evidence-main"><div class="evidence-top"><span class="tag unverified">Unverified</span><span>Single-source / leak-family claim</span></div><h3>Steve Rogers caused the death of Doom's family.</h3><p>This claim circulates in leak discussions, but the reliable material reviewed here does not establish it. Russo confirms a lost child; no primary source connects the loss to Steve, names a spouse, or identifies an accident. It is excluded from the leading reconstruction.</p><p class="source-line">Evidence boundary: compare the interview statement with the unsupported extension. <a class="src" href="sources.html#s13" aria-label="Source S13">S13</a></p></div>
+    </article>
+    <article class="evidence-item" data-status="speculation" data-search="Doom Earth 828 origin home universe Reed Richards Victor">
+      <div class="evidence-code">E-017</div><div class="evidence-main"><div class="evidence-top"><span class="tag speculation">Speculation</span><span>Unresolved universe identity</span></div><h3>Doom originates from Earth-828.</h3><p>The Fantastic Four come from Earth-828, and Reed has a history with Victor. No official source reviewed here explicitly assigns Doom's home universe a number. The shared world is possible, not established.</p><p class="source-line">Sources establish Earth-828 and the Reed/Doom relationship separately. <a class="src" href="sources.html#s06" aria-label="Source S06">S06</a> <a class="src" href="sources.html#s07" aria-label="Source S07">S07</a></p></div>
+    </article>
+    <article class="evidence-item" data-status="speculation" data-search="Doom Tony Stark variant identity multiverse theory RDJ">
+      <div class="evidence-code">E-018</div><div class="evidence-main"><div class="evidence-top"><span class="tag speculation">Speculation</span><span>Popular casting theory</span></div><h3>Doom is a Tony Stark variant.</h3><p>Same actor, different named role. Casting symmetry may be thematically important, but it is not proof of shared identity. The studio's current guide names Victor von Doom, and the filmmakers discuss him as Doom.</p><p class="source-line">Sources: official role identification and EW creator interview. <a class="src" href="sources.html#s02" aria-label="Source S02">S02</a> <a class="src" href="sources.html#s07" aria-label="Source S07">S07</a></p></div>
+    </article>
+    <article class="evidence-item" data-status="speculation" data-search="Doom restores family Franklin Richards Wanda reality rewriting child">
+      <div class="evidence-code">E-019</div><div class="evidence-main"><div class="evidence-top"><span class="tag speculation">Speculation</span><span>Possible motive mechanism</span></div><h3>Doom intends to restore his child using Wanda or Franklin.</h3><p>Child loss, Wanda's power and Franklin Richards' reality-altering potential form a tempting pattern. No released source says these elements are connected in this way. It remains a possible motive, not a finding.</p><p class="source-line">Sources: Russo's child-loss remark and the Wanda scene. <a class="src" href="sources.html#s13" aria-label="Source S13">S13</a> <a class="src" href="sources.html#s10" aria-label="Source S10">S10</a></p></div>
+    </article>
+  </div>
+  <p class="empty-state" id="evidence-empty" hidden>No entries match that search. Try a broader term or reset the classification.</p>
+</section>
+<section class="section-block closing-note"><h2>What this ledger deliberately excludes</h2><p>Anonymous claims that depend on unreleased scenes, exact plot leaks with no traceable provenance, fan-edited screenshots, and invented character identifications are not used as factual support. They may be mentioned as rumours only when they help test a specific hypothesis.</p></section>
 
-<script>
-(function(){
-  var btn=document.querySelector('.nav-toggle');
-  if(btn) btn.addEventListener('click',function(){document.querySelector('.nav-links').classList.toggle('open');});
-  var q=document.getElementById('q');
-  var filter='all';
-  function apply(){
-    var term=(q.value||'').toLowerCase();
-    document.querySelectorAll('.ev-table tbody tr').forEach(function(tr){
-      var text=tr.textContent.toLowerCase();
-      var cls=tr.getAttribute('data-class');
-      var show=(filter==='all'||cls===filter) && (term===''||text.indexOf(term)!==-1);
-      tr.style.display=show?'':'none';
-    });
-    document.querySelectorAll('.evidence-group').forEach(function(g){
-      var any=Array.from(g.querySelectorAll('tbody tr')).some(function(tr){return tr.style.display!==''?false:true;})?false:true;
-      // show group if any row visible
-      var visible=g.querySelectorAll('tbody tr:not([style*="display: none"])').length>0;
-      g.style.display=visible?'':'none';
-    });
-  }
-  if(q) q.addEventListener('input',apply);
-  document.querySelectorAll('[data-filter]').forEach(function(b){
-    b.addEventListener('click',function(){filter=b.getAttribute('data-filter');apply();});
-  });
-  apply();
-})();
-</script>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div><span class="eyebrow">PROJECT DOOMSDAY · OPEN ARCHIVE</span><p>Evidence first. Interpretation second. Prediction last.</p></div>
+    <div class="footer-right"><a href="index.html">Return to command centre</a><span>Last audited: 9 December 2026</span></div>
+  </div>
+  <p class="disclaimer">Unofficial fan research. Not affiliated with Marvel Studios, Disney or Marvel Comics. Film story predictions are explicitly labelled and may be wrong.</p>
+</footer>
 </body>
 </html>
