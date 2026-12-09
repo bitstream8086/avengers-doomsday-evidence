@@ -12,8 +12,8 @@ A source-led, ten-page static website investigating Marvel Studios' *Avengers: D
 | `multiverse.html` | MCU continuity, universe map and chronology |
 | `gathering.html` | Character affiliations and characters identified through tie-in scenes |
 | `evidence.html` | Trailers, public clips, event footage reports and official still gallery |
-| `comics.html` | Comic-book precedents, including the 2015 *Secret Wars* event |
-| `theories.html` | Competing reconstructions, leak audit and the sequel-structure deduction |
+| `comics.html` | Comic-book precedents, including the 2015 *Secret Wars* event and S43 reading map |
+| `theories.html` | Competing reconstructions, leak audit and claim-by-claim audit of “The End of the World” |
 | `reconstruction.html` | A predicted narrative with explicit uncertainty |
 | `sources.html` | Dated, classified source registry |
 
@@ -39,7 +39,7 @@ The public deployment URL was not verified during this audit; repository commits
 
 - The dossier's search box and classification selector filter evidence entries.
 - The multiverse timeline has a working year filter.
-- All pages share the same navigation, stylesheet and footer.
+- All pages share the same navigation, active-page state, stylesheet and footer.
 - Layouts adapt to mobile widths.
 - Reduced-motion preferences are respected.
 - External links open in a new tab with `rel="noopener noreferrer"`.
@@ -57,15 +57,19 @@ Every substantive claim should be classified as one of:
 - **Inference** — a reasoned conclusion derived from evidence.
 - **Speculation** — a plausible possibility beyond what the evidence establishes.
 
-A source may be reliable for one narrow claim and irrelevant to another. A quote from a filmmaker is evidence of what that person said; it is not the same as a scene in the film. A Reddit retrospective is not independent corroboration of the underlying leak. Comic-book parallels provide an interpretive model, not proof of an adaptation.
+A source may be reliable for one narrow claim and irrelevant to another. A quote from a filmmaker is evidence of what that person said; it is not the same as a scene from the film. A Reddit retrospective is not independent corroboration of the underlying leak. Comic-book parallels provide an interpretive model, not proof of an adaptation.
 
 The archive deliberately does **not** treat Feige's comments about the singular-world setting of *Secret Wars* and looking to the comics as confirmation that *Doomsday* ends with Doom victorious. The ending remains a prediction. Likewise, a preview-reel sequence is not automatically the feature film's first scene.
 
+The ComicBookMovie article “The End of the World” (S43) is classified as a user-submitted editorial. Its creative argument is traced to director interviews, a music-label announcement, released scenes and comic precedents. The editorial's specific predictions are not treated as plot evidence.
+
 ## Current audit notes
 
-The current source registry contains 52 uniquely identified records (S01–S52) and the dossier contains 47 evidence entries (E-001–E-047). The registry distinguishes primary official clips from second-hand scene descriptions, and records the source publication date separately from the event date when known.
+The current source registry contains **64 uniquely identified records** (S01–S64, with intentional gaps in the numbering). The dossier contains **53 uniquely identified evidence entries** (E-001–E-053). The registry distinguishes official source material from secondary scene descriptions and records event dates separately from publication dates when known.
 
 The official still gallery uses image assets linked from Disney's current film page. Those stills are credited to Marvel Studios / Disney and are promotional evidence, not plot summaries.
+
+All site pages load `assets/site.css` and `assets/site.js`. The unused root-level `styles.css` has been removed to avoid maintaining a stale duplicate stylesheet.
 
 The former `avengers-doomsday-investigation.html` address redirects visitors to `index.html`.
 
