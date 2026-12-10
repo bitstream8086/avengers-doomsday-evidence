@@ -1,22 +1,29 @@
 # Project Doomsday — Investigative Archive
 
-A source-led, eleven-page static website investigating Marvel Studios' *Avengers: Doomsday*.
+A plot-first, twelve-page static website investigating Marvel Studios' *Avengers: Doomsday*.
 
 ## Pages
 
 | File | Purpose |
 |---|---|
-| `index.html` | Command centre: key discoveries, central questions and the leading hypothesis |
+| `index.html` | Command centre: highest-priority plot leads and current predictions |
+| `opening-file.html` | Priority case file: June/August opening leaks, conflicting Spider-Man outcomes and Earth-number mismatch |
 | `dossier.html` | Searchable evidence ledger with six evidence classifications |
-| `architect.html` | Victor von Doom, his motive and the Reed/Sue relationships |
-| `multiverse.html` | MCU continuity, universe map and chronology |
-| `gathering.html` | Character affiliations and characters identified through tie-in scenes |
-| `evidence.html` | Trailers, public clips, event footage reports and official still gallery |
-| `comics.html` | Comic-book precedents, including the 2015 *Secret Wars* event and S43 reading map |
-| `theories.html` | Competing reconstructions, leak audit and claim-by-claim audit of “The End of the World” |
-| `reconstruction.html` | A predicted narrative with explicit uncertainty |
-| `sources.html` | Dated, classified source registry |
-| `field-report.html` | 10 December intelligence dispatch: Magneto, the threatened Earth, “stolen lives” and testable predictions |
+| `theories.html` | Competing endgame reconstructions and leak-family audits |
+| `reconstruction.html` | Predicted narrative with explicit falsifiers |
+| `field-report.html` | Intelligence dispatches: leak audits, hidden-cast signals and targeted predictions |
+| `sources.html` | Dated source registry with original report lineage |
+| `architect.html` | Doom’s motive, grief and Reed/Sue history |
+| `multiverse.html` | Advanced Earth-number and collision analysis; no beginner glossary |
+| `gathering.html` | Team map focused on strategic roles and faction fault lines |
+| `evidence.html` | Trailers, public clips, event-footage reports and visual clues |
+| `comics.html` | Comic precedents used as adaptation models, not spoilers |
+
+## Project priorities
+
+1. **Plot predictions and leaks first.** Find relevant Doomsday plot claims, trace their earliest known source, compare versions, separate independent reporting from repeated retellings, and state what would falsify each prediction.
+2. **A distinctive Doomsday identity.** Use Latverian iron, deep emerald, restrained gold, ominous red and classified intelligence-file details.
+3. **No beginner-level filler.** Do not explain obvious MCU characters, familiar multiverse vocabulary or basic franchise history. Include background only when it changes a plot hypothesis, exposes a contradiction or establishes a source’s provenance.
 
 ## Run locally
 
@@ -66,13 +73,13 @@ The ComicBookMovie article “The End of the World” (S43) is classified as a u
 
 ## Current audit notes
 
-The current source registry contains **79 uniquely identified records** (S01–S79, with intentional gaps in the numbering). The dossier contains **69 uniquely identified evidence entries** (E-001–E-069, with intentional gaps in the numbering). The registry distinguishes official source material from secondary scene descriptions and records event dates separately from publication dates when known.
+The current source registry contains **87 uniquely identified records** (S01–S87, with intentional gaps in the numbering). The dossier contains **76 uniquely identified evidence entries** (E-001–E-076, with intentional gaps in the numbering). The registry distinguishes official source material from secondary scene descriptions and records event dates separately from publication dates when known.
 
 The official still gallery uses image assets linked from Disney's current film page. Those stills are credited to Marvel Studios / Disney and are promotional evidence, not plot summaries.
 
-The 10 December field report is linked from the command centre and source registry. Its follow-up separates the anonymous 19-page plot claim and the older white-armoured Battleworld rumour from Joe Russo’s on-record statement that many characters remain unrevealed. A further preview cross-check records one narrow match between the 3 December “buzzingmovie” thread and The Direct’s 4 December first-hand Gold Coast footage report: Steve and Peggy’s son James. A hidden-cast board then separates Joe Russo’s “only Victor von Doom” statement from the Hugh Jackman and Tom Holland actor hints, and records Hüller’s confirmed cameo without guessing her role or the Latverian Witches’ identities. The latest provenance audit revisits the July Qewbite/Russian Telegram summary and Anthony Russo’s late finalisation comment; it does not count trailer-era matches as pre-release predictions. A story-structure update adds Anthony Russo’s earlier confirmation that the full cast was not yet announced, Simu Liu’s account of scene-level actor guidance, and Stan/John-Kamen’s description of the New Avengers’ unresolved team dynamics at the start.
+The opening-sequence case file is the first research destination after the command centre. It tracks the June and August prologue leak versions, the conflicting Spider-Man outcomes and the Earth-1127/Earth-96283 discrepancy. The World Index is now an advanced collision analysis rather than a beginner timeline. The 10 December field report remains linked from the command centre and source registry. Its follow-up separates the anonymous 19-page plot claim and the older white-armoured Battleworld rumour from Joe Russo’s on-record statement that many characters remain unrevealed. A further preview cross-check records one narrow match between the 3 December “buzzingmovie” thread and The Direct’s 4 December first-hand Gold Coast footage report: Steve and Peggy’s son James. A hidden-cast board then separates Joe Russo’s “only Victor von Doom” statement from the Hugh Jackman and Tom Holland actor hints, and records Hüller’s confirmed cameo without guessing her role or the Latverian Witches’ identities. The latest provenance audit revisits the July Qewbite/Russian Telegram summary and Anthony Russo’s late finalisation comment; it does not count trailer-era matches as pre-release predictions. A story-structure update adds Anthony Russo’s earlier confirmation that the full cast was not yet announced, Simu Liu’s account of scene-level actor guidance, and Stan/John-Kamen’s description of the New Avengers’ unresolved team dynamics at the start.
 
-All site pages load `assets/site.css` and `assets/site.js`. The unused root-level `styles.css` has been removed to avoid maintaining a stale duplicate stylesheet.
+All site pages load `assets/site.css` and `assets/site.js`. The shared visual system now uses a darker Latverian palette, emerald light, metallic gold and restrained red warning accents. The unused root-level `styles.css` has been removed to avoid maintaining a stale duplicate stylesheet.
 
 The former `avengers-doomsday-investigation.html` address redirects visitors to `index.html`.
 
