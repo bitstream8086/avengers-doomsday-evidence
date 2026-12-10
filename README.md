@@ -66,11 +66,11 @@ The ComicBookMovie article “The End of the World” (S43) is classified as a u
 
 ## Current audit notes
 
-The current source registry contains **67 uniquely identified records** (S01–S67, with intentional gaps in the numbering). The dossier contains **56 uniquely identified evidence entries** (E-001–E-056). The registry distinguishes official source material from secondary scene descriptions and records event dates separately from publication dates when known.
+The current source registry contains **70 uniquely identified records** (S01–S70, with intentional gaps in the numbering). The dossier contains **59 uniquely identified evidence entries** (E-001–E-059, with intentional gaps in the numbering). The registry distinguishes official source material from secondary scene descriptions and records event dates separately from publication dates when known.
 
 The official still gallery uses image assets linked from Disney's current film page. Those stills are credited to Marvel Studios / Disney and are promotional evidence, not plot summaries.
 
-The 10 December field report is linked from the shared navigation on every archive page. It separates the newly discussed Magneto/parallel-Earth shot from the unverified claim that Magneto causes an Incursion, and tests the trailer’s child-focused reading of “stolen lives.”
+The 10 December field report is linked from the command centre and source registry. Its follow-up separates the anonymous 19-page plot claim and the older white-armoured Battleworld rumour from Joe Russo’s on-record statement that many characters remain unrevealed. It does not treat repeated rumour coverage as corroboration.
 
 All site pages load `assets/site.css` and `assets/site.js`. The unused root-level `styles.css` has been removed to avoid maintaining a stale duplicate stylesheet.
 
