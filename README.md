@@ -66,11 +66,11 @@ The ComicBookMovie article “The End of the World” (S43) is classified as a u
 
 ## Current audit notes
 
-The current source registry contains **70 uniquely identified records** (S01–S70, with intentional gaps in the numbering). The dossier contains **59 uniquely identified evidence entries** (E-001–E-059, with intentional gaps in the numbering). The registry distinguishes official source material from secondary scene descriptions and records event dates separately from publication dates when known.
+The current source registry contains **70 uniquely identified records** (S01–S70, with intentional gaps in the numbering). The dossier contains **60 uniquely identified evidence entries** (E-001–E-060, with intentional gaps in the numbering). The registry distinguishes official source material from secondary scene descriptions and records event dates separately from publication dates when known.
 
 The official still gallery uses image assets linked from Disney's current film page. Those stills are credited to Marvel Studios / Disney and are promotional evidence, not plot summaries.
 
-The 10 December field report is linked from the command centre and source registry. Its follow-up separates the anonymous 19-page plot claim and the older white-armoured Battleworld rumour from Joe Russo’s on-record statement that many characters remain unrevealed. It does not treat repeated rumour coverage as corroboration.
+The 10 December field report is linked from the command centre and source registry. Its follow-up separates the anonymous 19-page plot claim and the older white-armoured Battleworld rumour from Joe Russo’s on-record statement that many characters remain unrevealed. A further preview cross-check records one narrow match between the 3 December “buzzingmovie” thread and The Direct’s 4 December first-hand Gold Coast footage report: Steve and Peggy’s son James. This does not validate the larger leak.
 
 All site pages load `assets/site.css` and `assets/site.js`. The unused root-level `styles.css` has been removed to avoid maintaining a stale duplicate stylesheet.
 
