@@ -1,6 +1,6 @@
 # Project Doomsday — Investigative Archive
 
-A source-led, ten-page static website investigating Marvel Studios' *Avengers: Doomsday*.
+A source-led, eleven-page static website investigating Marvel Studios' *Avengers: Doomsday*.
 
 ## Pages
 
@@ -16,6 +16,7 @@ A source-led, ten-page static website investigating Marvel Studios' *Avengers: D
 | `theories.html` | Competing reconstructions, leak audit and claim-by-claim audit of “The End of the World” |
 | `reconstruction.html` | A predicted narrative with explicit uncertainty |
 | `sources.html` | Dated, classified source registry |
+| `field-report.html` | 10 December intelligence dispatch: Magneto, the threatened Earth, “stolen lives” and testable predictions |
 
 ## Run locally
 
@@ -46,7 +47,7 @@ The public deployment URL was not verified during this audit; repository commits
 
 ## Research cut-off and evidence policy
 
-**Research cut-off: 9 December 2026.** This is a pre-release investigation, not a review or a spoiler report.
+**Research cut-off: 10 December 2026.** This is a pre-release investigation, not a review or a spoiler report.
 
 Every substantive claim should be classified as one of:
 
@@ -65,9 +66,11 @@ The ComicBookMovie article “The End of the World” (S43) is classified as a u
 
 ## Current audit notes
 
-The current source registry contains **64 uniquely identified records** (S01–S64, with intentional gaps in the numbering). The dossier contains **53 uniquely identified evidence entries** (E-001–E-053). The registry distinguishes official source material from secondary scene descriptions and records event dates separately from publication dates when known.
+The current source registry contains **67 uniquely identified records** (S01–S67, with intentional gaps in the numbering). The dossier contains **53 uniquely identified evidence entries** (E-001–E-053). The registry distinguishes official source material from secondary scene descriptions and records event dates separately from publication dates when known.
 
 The official still gallery uses image assets linked from Disney's current film page. Those stills are credited to Marvel Studios / Disney and are promotional evidence, not plot summaries.
+
+The 10 December field report is linked from the shared navigation on every archive page. It separates the newly discussed Magneto/parallel-Earth shot from the unverified claim that Magneto causes an Incursion, and tests the trailer’s child-focused reading of “stolen lives.”
 
 All site pages load `assets/site.css` and `assets/site.js`. The unused root-level `styles.css` has been removed to avoid maintaining a stale duplicate stylesheet.
 
