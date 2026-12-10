@@ -28,14 +28,6 @@ The site must preserve this order:
 2. **Doomsday visual identity second.** Keep the distinctive cinematic Latverian design: near-black, acid green, bone, tarnished gold, restrained warning red and the existing display/type system.
 3. **No beginner-level filler.** Do not explain basic MCU lore, obvious character identities, standard multiverse terminology or familiar franchise history. Include background only when it changes a plot theory, resolves a contradiction or establishes a source’s provenance.
 
-## Editorial priorities
-
-The site must preserve this order:
-
-1. **Predictions and leaks first.** Search for substantive Doomsday plot information, trace the earliest public source, compare competing versions, identify whether reports are independent, and make each prediction testable.
-2. **Doomsday visual identity second.** Keep the distinctive cinematic Latverian design: near-black, acid green, bone, tarnished gold, restrained warning red and the existing display/type system.
-3. **No beginner-level filler.** Do not explain basic MCU lore, obvious character identities, standard multiverse terminology or familiar franchise history. Include background only when it changes a plot theory, resolves a contradiction or establishes a source’s provenance.
-
 ## Run locally
 
 No build step, no dependencies. Open `index.html`, or serve the repository root:
