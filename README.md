@@ -1,78 +1,56 @@
-# Project Doomsday — Investigative Archive
+# Doomsday: The Leak Issue
 
-A source-led, ten-page static website investigating Marvel Studios' *Avengers: Doomsday*.
+An unofficial, non-commercial research archive for Marvel Studios' *Avengers: Doomsday* (18 December 2026).
+
+The site is built around the film's leaked plot, not its marketing. It skips the material a casual reader already knows and starts at the deep end: the four competing outlines, the specific deaths, the ending, the comics patterns, and the parts of the marketing that quietly confirm the leak. Every substantive claim is dated, graded and linked.
 
 ## Pages
 
 | File | Purpose |
 |---|---|
-| `index.html` | Command centre: key discoveries, central questions and the leading hypothesis |
-| `dossier.html` | Searchable evidence ledger with six evidence classifications |
-| `architect.html` | Victor von Doom, his motive and the Reed/Sue relationships |
-| `multiverse.html` | MCU continuity, universe map and chronology |
-| `gathering.html` | Character affiliations and characters identified through tie-in scenes |
-| `evidence.html` | Trailers, public clips, event footage reports and official still gallery |
-| `comics.html` | Comic-book precedents, including the 2015 *Secret Wars* event and S43 reading map |
-| `theories.html` | Competing reconstructions, leak audit and claim-by-claim audit of “The End of the World” |
-| `reconstruction.html` | A predicted narrative with explicit uncertainty |
-| `sources.html` | Dated, classified source registry |
+| `index.html` | Cover dossier: the film in one breath, confirmed marketing, six deep cuts, the death board, the ending and a comparison of the four leak versions |
+| `leak.html` | The full plot, chapter by chapter — cold open to both post-credits scenes — with the contradictions left visible |
+| `predictions.html` | Twelve confidence-graded calls, the death pool, three possible endings, six wildcards and the falsifiers |
+| `evidence.html` | Dated timeline of confirmations, official image gallery, on-record quotes, release and runtime facts |
+| `sources.html` | All 39 sources, grouped as official, reporting, leaks and comics context, with a methodology note |
+
+`avengers-doomsday-investigation.html` is a legacy redirect to `index.html`.
 
 ## Run locally
 
-Open `index.html` in a browser, or serve the repository root with any static HTTP server. No package installation or build step is required.
-
-For example, from the repository directory:
+No build step, no dependencies. Open `index.html`, or serve the repository root:
 
 ```sh
-python -m http.server 8000
+python3 -m http.server 8000
 ```
 
 Then open `http://localhost:8000`.
 
-## GitHub Pages
+## Design
 
-The site is plain static HTML, CSS and JavaScript. To publish it, open **Settings → Pages**, select deployment from the `main` branch and the root folder, then wait for the Pages deployment to finish. The repository includes `.nojekyll`.
+- Custom design system in `assets/css/doom.css`: near-black, acid green, bone, tarnished gold; Anton display, Bodoni Moda italics, Inter Tight body and Space Mono labels.
+- Six official Marvel Studios images in `assets/img/`. No generated artwork.
+- Sticky header, scroll progress, countdown to release, ticker marquees, scroll reveals, responsive navigation and a click-to-reveal redaction gate.
+- Motion is disabled under `prefers-reduced-motion`.
 
-The public deployment URL was not verified during this audit; repository commits being present does not by itself prove that Pages is serving the site.
+## Evidence policy
 
-## Interaction and accessibility
+Claims are labelled:
 
-- The dossier's search box and classification selector filter evidence entries.
-- The multiverse timeline has a working year filter.
-- All pages share the same navigation, active-page state, stylesheet and footer.
-- Layouts adapt to mobile widths.
-- Reduced-motion preferences are respected.
-- External links open in a new tab with `rel="noopener noreferrer"`.
+- **Confirmed** — seen or heard in released footage, or stated by Marvel.
+- **Reported** — a named outlet with a track record, or an on-record interview.
+- **Leak** — an outline or viral thread. Unverified, even when corroborated later.
+- **Contested** — the drafts disagree.
+- **Theory** — the archive's own reading, clearly marked.
 
-## Research cut-off and evidence policy
+A repost is not a second source. An outlet summarising the same anonymous thread does not corroborate it. A comics precedent is not a film scene. The February 2026 outline is treated as the foundational leak because named people validated it, not because it is official.
 
-**Research cut-off: 9 December 2026.** This is a pre-release investigation, not a review or a spoiler report.
+Research cut-off: **10 December 2026**.
 
-Every substantive claim should be classified as one of:
+## Browser verification
 
-- **Confirmed** — official studio material or directly inspectable released footage.
-- **Corroborated** — independently supported by multiple credible sources, without direct official confirmation.
-- **Reported** — a recognised outlet's account or an on-record interview.
-- **Unverified** — leaks, anonymous posts and claims without authenticated provenance.
-- **Inference** — a reasoned conclusion derived from evidence.
-- **Speculation** — a plausible possibility beyond what the evidence establishes.
-
-A source may be reliable for one narrow claim and irrelevant to another. A quote from a filmmaker is evidence of what that person said; it is not the same as a scene from the film. A Reddit retrospective is not independent corroboration of the underlying leak. Comic-book parallels provide an interpretive model, not proof of an adaptation.
-
-The archive deliberately does **not** treat Feige's comments about the singular-world setting of *Secret Wars* and looking to the comics as confirmation that *Doomsday* ends with Doom victorious. The ending remains a prediction. Likewise, a preview-reel sequence is not automatically the feature film's first scene.
-
-The ComicBookMovie article “The End of the World” (S43) is classified as a user-submitted editorial. Its creative argument is traced to director interviews, a music-label announcement, released scenes and comic precedents. The editorial's specific predictions are not treated as plot evidence.
-
-## Current audit notes
-
-The current source registry contains **64 uniquely identified records** (S01–S64, with intentional gaps in the numbering). The dossier contains **53 uniquely identified evidence entries** (E-001–E-053). The registry distinguishes official source material from secondary scene descriptions and records event dates separately from publication dates when known.
-
-The official still gallery uses image assets linked from Disney's current film page. Those stills are credited to Marvel Studios / Disney and are promotional evidence, not plot summaries.
-
-All site pages load `assets/site.css` and `assets/site.js`. The unused root-level `styles.css` has been removed to avoid maintaining a stale duplicate stylesheet.
-
-The former `avengers-doomsday-investigation.html` address redirects visitors to `index.html`.
+`.agents/skills/agent-browser/SKILL.md` documents the `agent-browser` CLI (Firefox engine) used to check the layout at desktop and mobile widths and to capture screenshots.
 
 ## Attribution
 
-Unofficial fan research. Official promotional imagery remains the property of Marvel Studios / Disney. This project is not affiliated with Marvel Studios, Disney or Marvel Comics.
+Unofficial fan research. Not affiliated with Marvel Studios, Disney or Marvel Comics. Official promotional imagery © Marvel Studios / Disney, reproduced for commentary and criticism. Leaked plot details remain unverified until the film is released.

@@ -1,129 +1,394 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#090d0b">
-<meta name="description" content="Project Doomsday — an evidence-led investigative archive into Marvel Studios' Avengers: Doomsday.">
-<title>The Command Centre · Project Doomsday</title>
-<link rel="preconnect" href="https://cdn.marvel.com">
-<link rel="stylesheet" href="assets/site.css">
-<script defer src="assets/site.js"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Doomsday: The Leak Issue — everything leaked, graded and sourced</title>
+<meta name="description" content="The full Avengers: Doomsday leak file: the validated plot outline, the confirmed trailer details, the deaths, the ending, and what the leaks cannot agree on. Unofficial fan archive.">
+<meta name="theme-color" content="#050705">
+<meta property="og:title" content="Doomsday: The Leak Issue">
+<meta property="og:description" content="The full leaked outline, the confirmed footage, the deaths and the ending — graded, dated and sourced.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/doom-tapestry.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bodoni+Moda:ital,opsz,wght@1,6..96,400;1,6..96,500&family=Inter+Tight:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/doom.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="masthead">
-    <a class="identity" href="index.html" aria-label="Project Doomsday command centre">
-      <span class="sigil" aria-hidden="true">D</span>
-      <span class="identity-text"><b>PROJECT DOOMSDAY</b><small>Multiversal intelligence archive</small></span>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="site-head">
+  <div class="head-inner">
+    <a class="brand" href="index.html" aria-label="Doomsday: The Leak Issue, home">
+      <span class="brand-d" aria-hidden="true">D</span>
+      <span class="brand-txt"><b>DOOMSDAY</b><small>THE LEAK ISSUE</small></span>
     </a>
-    <div class="mast-meta"><span>ARCHIVE / 2026</span><span class="live-dot"></span><span>RESEARCH CUT-OFF · 09 DEC 2026</span></div>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="index.html" aria-current="page"><i>00</i>The file</a>
+      <a href="leak.html"><i>01</i>The leak</a>
+      <a href="predictions.html"><i>02</i>Predictions</a>
+      <a href="evidence.html"><i>03</i>Evidence</a>
+      <a href="sources.html"><i>04</i>Sources</a>
+    </nav>
+    <div class="head-right">
+      <span class="countdown" id="countdown">T–09D</span>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
   </div>
-  <nav class="primary-nav" aria-label="Main navigation"><a href="index.html" aria-current="page"><span>00</span>Command centre</a><a href="dossier.html" ><span>01</span>The dossier</a><a href="architect.html" ><span>02</span>The architect</a><a href="multiverse.html" ><span>03</span>The multiverse</a><a href="gathering.html" ><span>04</span>The gathering</a><a href="evidence.html" ><span>05</span>Evidence room</a><a href="comics.html" ><span>06</span>Comic archive</a><a href="theories.html" ><span>07</span>Theories</a><a href="reconstruction.html" ><span>08</span>Final reconstruction</a><a href="sources.html" ><span>09</span>Source registry</a></nav>
 </header>
-<main id="main" class="page-wrap">
 
-<section class="hero">
-  <div class="hero-copy">
-    <p class="eyebrow"><span class="eyebrow-line"></span> Case zero · Multiversal threat assessment</p>
-    <h1>The truth is<br><em>somewhere in the collision.</em></h1>
-    <p class="hero-lede">A source-led investigation into <i>Avengers: Doomsday</i>: what Marvel has established, what reporting has added, what the clues suggest, and what remains unknowable before the film opens.</p>
-    <div class="hero-actions"><a class="button button-primary" href="dossier.html">Open the evidence dossier <span>↗</span></a><a class="text-link" href="reconstruction.html">Read the leading reconstruction</a></div>
-    <div class="hero-meta"><span>FILE STATUS <b>ACTIVE</b></span><span>AS OF <b>09 DEC 2026</b></span><span>FILM STATUS <b>UNRELEASED</b></span></div>
+<div class="strip" aria-hidden="true">
+  <div class="strip-track">
+    <span>Unofficial fan archive</span><span>Full plot spoilers</span><span>Every claim graded</span><span>US 18.12.26 · 151 min</span><span>Unofficial fan archive</span><span>Full plot spoilers</span><span>Every claim graded</span><span>US 18.12.26 · 151 min</span>
   </div>
-  <figure class="hero-art">
-    <img src="https://cdn.marvel.com/content/2x/avengersdoomsday_lob_crd_03.webp" alt="Official Avengers: Doomsday teaser poster: a cloaked figure faces a large illuminated tapestry in a stone hall.">
-    <figcaption><span>OFFICIAL KEY ART</span><a href="https://movies.disney.com/avengers-doomsday" target="_blank" rel="noopener noreferrer">Disney film page ↗</a></figcaption>
-  </figure>
-</section>
+</div>
 
-<section class="section-block situation">
-  <div class="section-heading"><div><span class="eyebrow">THE SITUATION</span><h2>Three worlds. One approaching collision.</h2></div><p class="section-intro">The official premise is deliberately spare: heroes from three distinct universes are placed on a collision course with an existential threat. It does not yet disclose the film's plot or its ending. <a class="src" href="sources.html#s01" aria-label="Source S01">S01</a></p></div>
-  <div class="fact-strip">
-    <div><strong>03</strong><span>universes in the official synopsis</span></div>
-    <div><strong>150 / 151</strong><span>minutes · Australian standard / Infinity Vision versions</span></div>
-    <div><strong>18·12</strong><span>US theatrical opening · 2026</span></div>
-    <div><strong>10</strong><span>dedicated archive pages</span></div>
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="kicker"><span>Marvel Studios</span><span>Doomsday</span><span>An unofficial dossier</span></p>
+        <h1>
+          <span class="small">The Avengers</span>
+          <span class="metal">Doomsday</span>
+          <span class="leak">the leak issue.</span>
+        </h1>
+        <p class="hero-deck">The full leaked outline. The deaths Marvel has hidden behind a memorial, a green eye and one very careful press tour. <b>Every load-bearing claim below is dated, graded and linked</b> — including the parts the leaks cannot agree on.</p>
+        <div class="hero-actions">
+          <a class="btn" href="leak.html">Read the full leak <span>→</span></a>
+          <a class="text-link" href="#ending">Skip to the ending <span>↘</span></a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>US release</dt><dd>18 Dec <b>26</b></dd></div>
+          <div><dt>Runtime</dt><dd>151 <b>min</b></dd></div>
+          <div><dt>Named deaths</dt><dd>7<b>+</b></dd></div>
+          <div><dt>Post-credits</dt><dd>0<b>2</b></dd></div>
+        </dl>
+        <p class="scroll-cue">Nine days out. The film is already online in pieces.</p>
+      </div>
+
+      <figure class="hero-poster">
+        <img src="assets/img/doom-tapestry.webp" alt="Official Avengers: Doomsday poster: Doctor Doom in a green cloak stands before a tapestry of a mother and child above a cracked Earth." width="600" height="900" fetchpriority="high">
+        <figcaption><span><b>Official key art</b><br>Marvel Studios, 2026</span><span>“12.18.26<br>is Doomsday.”</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span><b>Valeria</b> · <b>Malachi</b> · Battleworld · Earth-828 · Souls of the Damned · Haazareth · <b>“I am Doom.”</b> · To me, my X-Men · Emperor Doom ·</span>
+      <span><b>Valeria</b> · <b>Malachi</b> · Battleworld · Earth-828 · Souls of the Damned · Haazareth · <b>“I am Doom.”</b> · To me, my X-Men · Emperor Doom ·</span>
+    </div>
   </div>
-  <p class="fineprint">The film is scheduled for 16 December in the UK and several international markets, and 18 December in the US. Disney's US page lists PG-13; Australia's records classify both versions M, with separate runtimes of 150 and 151 minutes. No Sri Lanka-specific opening date is asserted here without a verified local listing. <a class="src" href="sources.html#s01" aria-label="Source S01">S01</a> <a class="src" href="sources.html#s23" aria-label="Source S23">S23</a> <a class="src" href="sources.html#s22" aria-label="Source S22">S22</a></p>
-</section>
 
-<section class="section-block">
-  <div class="section-heading"><div><span class="eyebrow">THE MOST IMPORTANT DISCOVERIES</span><h2>Six findings that change the shape of the case.</h2></div><p class="section-intro">These are the strongest clues presently available—not six plot spoilers.</p></div>
-  <div class="finding-grid">
-    <article class="finding"><div class="finding-top"><span>01 / IDENTITY</span><span class="tag confirmed">Confirmed</span></div><h3>Doom is Victor von Doom.</h3><p>Marvel identifies Robert Downey Jr.'s role as Victor von Doom. Shared casting with Tony Stark is not evidence that the characters are the same person. <a class="src" href="sources.html#s02" aria-label="Source S02">S02</a> <a class="src" href="sources.html#s03" aria-label="Source S03">S03</a></p></article>
-    <article class="finding"><div class="finding-top"><span>02 / HISTORY</span><span class="tag reported">Reported</span></div><h3>Reed, Victor and Sue share a history.</h3><p>Joe Russo says Reed and Victor were close friends at university and that Sue is more cautious about Victor. Downey Jr. says the Doom/Sue dynamic is integral to the film. Their exact shared history remains undisclosed. <a class="src" href="sources.html#s07" aria-label="Source S07">S07</a> <a class="src" href="sources.html#s30" aria-label="Source S30">S30</a> <a class="src" href="sources.html#s38" aria-label="Source S38">S38</a></p></article>
-    <article class="finding"><div class="finding-top"><span>03 / CAUSATION</span><span class="tag inference">Inference</span></div><h3>Doom appears to be behind the incursions.</h3><p>In the <i>Brand New Day</i> extended-cut scene, Strange attributes the incursions to Doom. That is a character's claim, but one with major narrative weight. <a class="src" href="sources.html#s11" aria-label="Source S11">S11</a> <a class="src" href="sources.html#s12" aria-label="Source S12">S12</a></p></article>
-    <article class="finding"><div class="finding-top"><span>04 / TARGETS</span><span class="tag confirmed">Confirmed dialogue</span></div><h3>The people Doom is taking may be the people who can stop him.</h3><p>Strange says Doom is taking those capable of stopping the incursions; the scene names Banner and Carol Danvers and shows Doom attacking the Sanctum. <a class="src" href="sources.html#s11" aria-label="Source S11">S11</a></p></article>
-    <article class="finding"><div class="finding-top"><span>05 / MOTIVE</span><span class="tag reported">Reported</span></div><h3>Doom has lost a child—but details are absent.</h3><p>Joe Russo confirms the loss in an interview. The identity, circumstances and timing have not been established. Claims about a named wife, son or Steve's responsibility go further than the evidence. <a class="src" href="sources.html#s13" aria-label="Source S13">S13</a></p></article>
-    <article class="finding"><div class="finding-top"><span>06 / FOLLOW-UP</span><span class="tag reported">Reported</span></div><h3><i>Secret Wars</i> appears to move onto one world.</h3><p>Feige describes its setting as a singular planet; GamesRadar identifies the intended comic parallel as Battleworld. That does not prove how <i>Doomsday</i> ends. <a class="src" href="sources.html#s14" aria-label="Source S14">S14</a></p></article>
-  </div>
-</section>
+  <!-- ================= BRIEF ================= -->
+  <section class="section" id="file">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="section-index"><b>00</b> / The file</span>
+          <h2>The whole film, <em>in one breath.</em></h2>
+        </div>
+        <p class="deck">This is the spine that four separate leaks agree on. The details around it are a war zone. Start here, then read the receipts.</p>
+      </div>
 
-<section class="section-block">
-  <div class="section-heading"><div><span class="eyebrow">THE CENTRAL QUESTIONS</span><h2>What the evidence still cannot answer.</h2></div></div>
-  <div class="question-layout">
-    <ol class="question-list">
-      <li><span>01</span><div><b>Why create or direct the incursions?</b><p>Is Doom trying to preserve one reality, manufacture a new one, or make himself its indispensable ruler?</p></div></li>
-      <li><span>02</span><div><b>What does he need from the people he takes?</b><p>Banner, Captain Marvel, Strange and Wanda point toward a combination of scientific, cosmic and magical capabilities—but the full mechanism is unknown.</p></div></li>
-      <li><span>03</span><div><b>What does “stolen lives” mean?</b><p>It may refer to branching timelines, survival after death, altered identities, or something much more specific. The trailer does not resolve the phrase.</p></div></li>
-      <li><span>04</span><div><b>Which universes are on the collision course?</b><p>Earth-828 is the Fantastic Four's world and Earth-10005 is the Fox X-Men continuity. The official synopsis does not enumerate all three worlds.</p></div></li>
-    </ol>
-    <aside class="margin-note"><span class="note-label">EDITORIAL RULE</span><p>When the source stops, the claim stops. A persuasive theory is not promoted to fact by being repeated.</p></aside>
-  </div>
-</section>
+      <div class="brief reveal" data-gate>
+        <div class="brief-head">
+          <h3>What Doomsday actually is</h3>
+          <span class="tag t-leak">Spoilers · leak-grade</span>
+        </div>
+        <p>Doom had a wife and a son. They are dead, and he blames the timeline Steve Rogers was never supposed to live in. So he does not invade Earth. He <b>collapses the multiverse into one planet</b>, kills the god who could stop him, and takes the survivors’ memories so nobody remembers there was ever anything else. The Avengers do not assemble in time. They assemble <em>after</em> the loss, on the wrong side of it.</p>
+        <p><span class="redact">Doom wins. He tears Loki’s power out, builds Battleworld from the wreckage of three Earths, resurrects the dead with their memories wiped, and crowns himself God Emperor. The film ends with the heroes alive, diminished, and unaware.</span></p>
+        <p style="margin:10px 0 0"><button class="reveal-line" type="button" data-reveal-group>Reveal the ending →</button></p>
+        <p class="fine">Composite of the 28 Feb 2026 outline, the May four-page revision and the 21 Aug viral thread — cross-checked against officially released footage. Individual claims are graded on <a href="leak.html">The Leak</a>; confidence is argued on <a href="predictions.html">Predictions</a>.</p>
+      </div>
 
-<section class="section-block lead-theory">
-  <div class="section-heading"><div><span class="eyebrow">THE LEADING THEORY</span><h2>The architect of a controlled collapse.</h2></div><span class="tag inference">Inference · medium confidence</span></div>
-  <p class="theory-lede">The best current explanation is that Doom is directing the incursions and assembling people whose abilities could let him control what survives. His plan likely combines an engineering problem, a magical problem and a personal wound: he has lost a child, and he is attempting to impose an answer on a multiverse that is coming apart.</p>
-  <p>This is not yet a claim that he is rebuilding reality for a particular spouse or son. Nor does it establish that he succeeds. The hypothesis explains the repeated pattern of abduction, the Scarlet Witch scene and the Strange warning with fewer extra assumptions than the rival explanations.</p>
-  <a class="text-link" href="theories.html">Compare all three reconstructions ↗</a>
-</section>
+      <div class="grid g3" style="margin-top:26px">
+        <div class="card reveal">
+          <div class="card-top"><span class="card-num">A / THE INCITING WOUND</span><span class="tag t-confirmed">On screen</span></div>
+          <h3>Doom’s family <em>has names.</em></h3>
+          <p>A 27 November TV spot runs a Latverian memorial for <b>Valeria von Doom</b> and <b>Malachi Von Doom</b> — wife and son. The official poster had already put a mother and child on the tapestry behind him.<a class="src" href="sources.html#s12">S12</a><a class="src" href="sources.html#s31">S31</a></p>
+          <p class="fine">Confirmed on screen. The names are not a fan invention.</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <div class="card-top"><span class="card-num">B / THE STOLEN LIFE</span><span class="tag t-confirmed">On screen</span></div>
+          <h3>Steve got <em>twelve years.</em></h3>
+          <p>Peggy, a house, a son. The final trailer opens on the life Steve built after Endgame and then asks the question the film is built on: <b>“Are you Steve Rogers?”</b><a class="src" href="sources.html#s01">S01</a><a class="src" href="sources.html#s18">S18</a></p>
+          <p class="fine">12 years is stated in the trailer. The son’s name is not.</p>
+        </div>
+        <div class="card reveal" data-delay="2">
+          <div class="card-top"><span class="card-num">C / THE THEFT</span><span class="tag t-leak">Leak consensus</span></div>
+          <h3>Loki dies <em>for his power.</em></h3>
+          <p>Every major outline has Doom tearing the power out of Loki — heart in one version, spine in another. The green magic in the mask and the throne room is the visual tell.<a class="src" href="sources.html#s04">S04</a><a class="src" href="sources.html#s08">S08</a></p>
+          <p class="fine">Loki’s “death” is the most consistent leak in the file.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section class="section-block">
-  <div class="section-heading"><div><span class="eyebrow">THE EVIDENCE BOARD</span><h2>The clues form a pattern.</h2></div><p class="section-intro">The arrows show the current argument, not a confirmed sequence of scenes.</p></div>
-  <div class="evidence-board" aria-label="Evidence relationship diagram">
-    <div class="board-node node-source"><span class="tag reported">Reported</span><b>Lost child</b><small>Russo interview</small></div>
-    <div class="board-node node-doom"><span class="tag confirmed">Confirmed identity</span><b>Victor von Doom</b><small>Latveria · science · sorcery</small></div>
-    <div class="board-node node-event"><span class="tag confirmed">Dialogue in released extra scene</span><b>Incursions</b><small>Strange names Doom</small></div>
-    <div class="board-node node-target"><span class="tag reported">Reported / observed</span><b>Hero collection</b><small>Banner · Carol · Wanda · Strange</small></div>
-    <div class="board-node node-outcome"><span class="tag inference">Inference</span><b>Controlled end-state</b><small>Survival · power · restoration?</small></div>
-    <span class="board-link link-a" aria-hidden="true">→</span><span class="board-link link-b" aria-hidden="true">→</span><span class="board-link link-c" aria-hidden="true">→</span>
-  </div>
-  <p class="fineprint">A diagram of reasoning, not a diagram of confirmed plot events. The final node remains a hypothesis.</p>
-</section>
+  <!-- ================= CONFIRMED ================= -->
+  <section class="section" id="confirmed">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="section-index"><b>01</b> / Already canon</span>
+          <h2>What the marketing <em>gave away.</em></h2>
+        </div>
+        <p class="deck">You do not need a leaker for these. Six things the trailer, TV spots and CCXP footage have already put on the record.</p>
+      </div>
 
-<section class="section-block recent">
-  <div class="section-heading"><div><span class="eyebrow">RECENT INVESTIGATIONS</span><h2>The case as it stands on 9 December.</h2></div><a class="text-link" href="evidence.html">Full promotional record ↗</a></div>
-  <div class="recent-list">
-    <article><time datetime="2026-12-09">09 DEC 2026</time><div><b>The New Avengers are still finding their footing</b><p>Sebastian Stan and Hannah John-Kamen describe a group whose internal dynamic remains unsettled at the start. This is character context, not a plot leak. <a class="src" href="sources.html#s49" aria-label="Source S49">S49</a></p></div></article>
-    <article><time datetime="2026-12-09">09 DEC 2026</time><div><b>Downey makes Doom and Sue’s history explicit</b><p>Downey says the Doom/Sue dynamic is integral, while the exact nature of that history remains undisclosed. <a class="src" href="sources.html#s30" aria-label="Source S30">S30</a> <a class="src" href="sources.html#s38" aria-label="Source S38">S38</a></p></div></article>
-    <article><time datetime="2026-12-08">08 DEC 2026</time><div><b>“We’ve Got Trust Issues” becomes public</b><p>The official clip shows X-Men and MCU heroes meeting at the damaged X-Mansion. An alliance is attempted, not guaranteed. <a class="src" href="sources.html#s48" aria-label="Source S48">S48</a></p></div></article>
-    <article><time datetime="2026-12-08">08 DEC 2026</time><div><b>World premiere and Infinity Vision announced</b><p>Marvel confirms the 14 December Los Angeles premiere, livestreamed on Disney+, and introduces Infinity Vision as a PLF certification. <a class="src" href="sources.html#s28" aria-label="Source S28">S28</a></p></div></article>
-    <article><time datetime="2026-12-07">07 DEC 2026</time><div><b>“Thor &amp; Steve” official clip released</b><p>A short character scene gives the reunion a dedicated beat without disclosing the reason for it. <a class="src" href="sources.html#s47" aria-label="Source S47">S47</a></p></div></article>
-    <article><time datetime="2026-12-04">04 DEC 2026</time><div><b>Soundtrack lead single released</b><p>Sienna Spiro's cover of Skeeter Davis's “The End of the World” drops as the lead single. Alan Silvestri's score follows on 11 Dec. The song will be featured in the film. <a class="src" href="sources.html#s53" aria-label="Source S53">S53</a></p></div></article>
-    <article><time datetime="2026-12-07">07 DEC 2026</time><div><b>UK fan event screens an exclusive preview</b><p>Disney confirms a London event and a sneak peek, but does not publish the footage. The event is not a scene transcript. <a class="src" href="sources.html#s36" aria-label="Source S36">S36</a></p></div></article>
-    <article><time datetime="2026-12-04">04 DEC 2026</time><div><b>Two important story bridges</b><p>The <i>Brand New Day</i> extended-cut scene has Strange identify Doom as the incursion threat; a GMA clip reportedly connects Reed’s question to Doom’s “greater plan”. <a class="src" href="sources.html#s11" aria-label="Source S11">S11</a> <a class="src" href="sources.html#s50" aria-label="Source S50">S50</a></p></div></article>
-    <article><time datetime="2026-12-01">01 DEC 2026</time><div><b>Russo outlines the opening and sequel connection</b><p>Joe Russo says the first image carries the highest stakes imaginable; Anthony says the two films are connected but not necessarily in the same way as earlier paired films. Neither reveals the ending. <a class="src" href="sources.html#s51" aria-label="Source S51">S51</a> <a class="src" href="sources.html#s52" aria-label="Source S52">S52</a></p></div></article>
-    <article><time datetime="2026-11-10">10 NOV 2026</time><div><b>VisionQuest post-credits: Doom finds Wanda</b><p>The released post-credits scene shows Doom moving rubble and saying “Scarlet Witch, awaken. Your power will be mine.” It strongly signals Wanda's return; it does not reveal whether she cooperates or what Doom intends to do with her. <a class="src" href="sources.html#s10" aria-label="Source S10">S10</a></p></div></article>
-  </div>
-</section>
+      <div class="grid g3">
+        <article class="media-card reveal">
+          <img src="assets/img/doom-eye.jpg" alt="Extreme close-up of Doctor Doom's metal mask and glowing green eye." loading="lazy">
+          <div class="media-body">
+            <span class="tag t-confirmed">Confirmed</span>
+            <h3>The mask comes off</h3>
+            <p>Magneto tries to tear it from his face in the November TV spot. Doom’s eyes are green; the face beneath is scarred. “He is pain. He is extinction.”<a class="src" href="sources.html#s20">S20</a><a class="src" href="sources.html#s23">S23</a></p>
+            <p class="fine">The green eyes are not a lighting choice. They match the magic.</p>
+          </div>
+        </article>
 
-<section class="section-block explore">
-  <div class="section-heading"><div><span class="eyebrow">EXPLORE THE ARCHIVE</span><h2>Ten files. One investigation.</h2></div></div>
-  <div class="explore-grid">
-    <a href="dossier.html"><span>01</span><b>The dossier</b><i>Open file ↗</i></a><a href="architect.html"><span>02</span><b>The architect</b><i>Open file ↗</i></a><a href="multiverse.html"><span>03</span><b>The multiverse</b><i>Open file ↗</i></a><a href="gathering.html"><span>04</span><b>The gathering</b><i>Open file ↗</i></a><a href="evidence.html"><span>05</span><b>Evidence room</b><i>Open file ↗</i></a><a href="comics.html"><span>06</span><b>Comic archive</b><i>Open file ↗</i></a><a href="theories.html"><span>07</span><b>Theories</b><i>Open file ↗</i></a><a href="reconstruction.html"><span>08</span><b>Final reconstruction</b><i>Open file ↗</i></a><a href="sources.html"><span>09</span><b>Source registry</b><i>Open file ↗</i></a>
-  </div>
-</section>
+        <article class="media-card reveal" data-delay="1">
+          <img src="assets/img/doom-sentinels.jpg" alt="Doctor Doom with arms spread in front of a damaged Sentinel and an explosion." loading="lazy">
+          <div class="media-body">
+            <span class="tag t-confirmed">Confirmed</span>
+            <h3>Doom commands the Sentinels</h3>
+            <p>CCXP footage shows Doom raising damaged Sentinels from the ground. Reed asks: “Did you do this, Victor?” Doom: “There is a greater plan.”<a class="src" href="sources.html#s27">S27</a><a class="src" href="sources.html#s14">S14</a></p>
+            <p class="fine">They are not Trask’s. They answer to Latveria.</p>
+          </div>
+        </article>
+
+        <article class="media-card reveal" data-delay="2">
+          <img src="assets/img/doom-witches.jpg" alt="Official poster: Doctor Doom climbs steps toward a throne, flanked by three hooded Latverian witches." loading="lazy">
+          <div class="media-body">
+            <span class="tag t-confirmed">Confirmed</span>
+            <h3>The witches are Latverian</h3>
+            <p>Three hooded figures flank Doom on the official poster. Joe Russo calls them an extension of Doom’s “very dark and ancient magic.” A Hot Toys figure names one <b>Haazareth Emerald</b>.<a class="src" href="sources.html#s24">S24</a><a class="src" href="sources.html#s25">S25</a></p>
+            <p class="fine">In comics, the Haazareth Three are demons Doom bargains with. That is not a small detail.</p>
+          </div>
+        </article>
+
+        <div class="card reveal">
+          <div class="card-top"><span class="card-num">04 / FAMILY</span><span class="tag t-confirmed">On screen</span></div>
+          <h3>Valeria <em>&amp;</em> Malachi</h3>
+          <p>The memorial lists a wife and son. The poster’s tapestry shows a mother and child. Doom’s motive is not conquest; it is a funeral he intends to hold across every universe at once.<a class="src" href="sources.html#s13">S13</a></p>
+          <p class="fine">Names visible in official footage. Relationship confirmed by the memorial’s wording.</p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <div class="card-top"><span class="card-num">05 / MAGIC</span><span class="tag t-confirmed">On screen</span></div>
+          <h3>“Hell answers <em>to me.</em>”</h3>
+          <p>The first official clip unleashes the <b>Souls of the Damned</b> on Thor. Green spirits, a screaming sky, Stormbreaker going dark. This is sorcery, not repulsor tech.<a class="src" href="sources.html#s28">S28</a><a class="src" href="sources.html#s01">S01</a></p>
+          <p class="fine">Doom is a sorcerer first in this film. The armor is the costume, not the weapon.</p>
+        </div>
+        <div class="card reveal" data-delay="2">
+          <div class="card-top"><span class="card-num">06 / THE DOOR</span><span class="tag t-confirmed">Confirmed</span></div>
+          <h3>House of M <em>is in.</em></h3>
+          <p>The Russo brothers have confirmed the film incorporates elements of <em>House of M</em>. That is the story where Wanda rewrites reality and the survivors wake up in a world that is wrong.<a class="src" href="sources.html#s26">S26</a></p>
+          <p class="fine">Combined with VisionQuest’s post-credits scene, this is the loudest hinge in the file.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DEEP CUTS ================= -->
+  <section class="section" id="deepcuts">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="section-index"><b>02</b> / Deep cuts</span>
+          <h2>Things a <em>casual fan</em> will miss.</h2>
+        </div>
+        <p class="deck">Six connections that turn the marketing into a confession. None of them are required to enjoy the film. All of them change what it means.</p>
+      </div>
+
+      <div class="deep-list">
+        <article class="deep-item reveal">
+          <span class="deep-num">01</span>
+          <h3>Malachi is an <em>MF DOOM</em> elegy.</h3>
+          <div>
+            <p>Doom’s son shares a name with King Malachi Dumile — MF DOOM’s brother, who died in 2017. The film opens on 18 December, the ninth anniversary of his death; the rapper’s own <em>Operation: Doomsday</em> is the reason the mask is a cultural object. Marvel has not confirmed the tribute, but the spelling, the date and the character’s own funeral make it hard to read as coincidence.<a class="src" href="sources.html#s36">S36</a></p>
+            <span class="tag t-reported">Reported · unconfirmed by Marvel</span>
+          </div>
+        </article>
+
+        <article class="deep-item reveal">
+          <span class="deep-num">02</span>
+          <h3>“Valeria” is the name <em>Doom gives Sue’s daughter.</em></h3>
+          <div>
+            <p>In the comics, Doom delivers Sue Storm’s second child and names her Valeria — the one person he treats as family. In <em>Secret Wars</em>, Sue becomes Doom’s wife in the reality he writes. The film gives Doom a wife called Valeria <em>and</em> puts Sue in the cast. That is either a devastating echo or the setup for the cruelest scene in the movie.<a class="src" href="sources.html#s13">S13</a></p>
+            <span class="tag t-theory">Theory · comics pattern</span>
+          </div>
+        </article>
+
+        <article class="deep-item reveal">
+          <span class="deep-num">03</span>
+          <h3>The Latverian Witches are the <em>Haazareth Three.</em></h3>
+          <div>
+            <p>In <em>Fantastic Four</em> #69, Doom bargains with three demons for power. The price is the soul of the woman he loves. The film’s three hooded witches, the “Haazareth Emerald” toy name and Russo’s “ancient magic” line all point at the same bargain — which would mean Doom’s family did not simply die. They were <em>taken</em>.<a class="src" href="sources.html#s24">S24</a><a class="src" href="sources.html#s25">S25</a></p>
+            <span class="tag t-leak">Leak-adjacent · strong comics match</span>
+          </div>
+        </article>
+
+        <article class="deep-item reveal">
+          <span class="deep-num">04</span>
+          <h3>“Steven Grant Rogers” is <em>not the son’s name.</em></h3>
+          <div>
+            <p>Peggy says the full name in the trailer and half the internet decided she was naming the boy. She is not. She is addressing her husband — the man whose stolen life the film is about. The son is called <b>James</b> in the 16-minute preview, and <b>Jim</b> in the February outline. The confusion is useful: it hides which Rogers the film is actually about.<a class="src" href="sources.html#s16">S16</a><a class="src" href="sources.html#s04">S04</a></p>
+            <span class="tag t-reported">Reported · preview</span>
+          </div>
+        </article>
+
+        <article class="deep-item reveal">
+          <span class="deep-num">05</span>
+          <h3>Loki’s magic is the <em>color of the mask.</em></h3>
+          <div>
+            <p>Every outline has Doom steal Loki’s power before the final act. The green light inside Doom’s mask, the green eyes, the green energy on the throne — the film has been colour-coding the theft since the first poster. Loki is not a side quest. He is the battery.<a class="src" href="sources.html#s08">S08</a><a class="src" href="sources.html#s23">S23</a></p>
+            <span class="tag t-theory">Theory · visual pattern</span>
+          </div>
+        </article>
+
+        <article class="deep-item reveal">
+          <span class="deep-num">06</span>
+          <h3>There are <em>two Steves.</em></h3>
+          <div>
+            <p>The trailer cuts between a clean-shaven Steve in suburbia and a bearded Steve in battle. The leaks call this a 10–12 year jump and two timelines. The simpler read: the film opens on the life Steve stole, then shows you the man who has to give it back. Either way, the beard is a clock.<a class="src" href="sources.html#s18">S18</a><a class="src" href="sources.html#s04">S04</a></p>
+            <span class="tag t-contested">Contested · cuts may be out of order</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DEATHS ================= -->
+  <section class="section" id="deaths">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="section-index"><b>03</b> / The body count</span>
+          <h2>Who <em>doesn’t</em> make it.</h2>
+        </div>
+        <p class="deck">“Doom doesn’t f— around,” the Russos said about the deaths. The leaks fill in the names. Treat every card below as a claim, not an obituary.</p>
+      </div>
+
+      <div class="death-board reveal">
+        <div class="death gone"><b>Loki</b><small>Power ripped out before the final act. Heart or spine depending on the draft.</small><span class="tag t-leak">Leak · high</span></div>
+        <div class="death gone"><b>James Rogers</b><small>Steve and Peggy’s son. Killed to make the stakes personal.</small><span class="tag t-leak">Leak · medium</span></div>
+        <div class="death gone"><b>Bucky Barnes</b><small>Named in the August death list.</small><span class="tag t-leak">Leak · medium</span></div>
+        <div class="death gone"><b>Professor X</b><small>Dies in the X-Mansion / Sentinel sequence.</small><span class="tag t-leak">Leak · medium</span></div>
+        <div class="death gone"><b>Mystique</b><small>Named in the August thread only.</small><span class="tag t-contested">Leak · low</span></div>
+        <div class="death gone"><b>Nightcrawler</b><small>Named in the August thread only.</small><span class="tag t-contested">Leak · low</span></div>
+        <div class="death gone"><b>Shuri</b><small>Named in the August thread; Wakanda sequence is in every outline.</small><span class="tag t-contested">Leak · low</span></div>
+        <div class="death gone"><b>Valeria &amp; Malachi</b><small>Already dead when the film begins. The entire motive.</small><span class="tag t-confirmed">Confirmed</span></div>
+      </div>
+
+      <p class="fine reveal" style="margin-top:16px;max-width:80ch">Not on the board, but worth watching: <b>Steve Rogers</b> (the leaks keep him alive to suffer), <b>Thor</b> (revenge for Loki is his whole arc), <b>Sue Storm</b> (the Malice rumour), and <b>Franklin Richards</b> (kidnapped in the August thread). The full case for each is on <a href="predictions.html">Predictions</a>.</p>
+    </div>
+  </section>
+
+  <!-- ================= ENDING ================= -->
+  <section class="section" id="ending">
+    <div class="wrap">
+      <div class="feature">
+        <div class="reveal">
+          <span class="eyebrow">The ending · leak-grade</span>
+          <blockquote>“All of you have lived <b>stolen lives.</b> But now you must give them back.”<cite>Doctor Doom · final trailer, 23 Nov 2026</cite></blockquote>
+          <p style="margin-top:22px;color:var(--ash);font-size:.92rem;max-width:60ch">That line is the film in miniature. Doom is not taking the world from the Avengers. He is reclaiming a world he believes they took from him. The leaks say he succeeds: Loki’s power, the Sentinels, the X-Men, the incursion — all of it is a construction project. The final act is not a battle for Earth. It is a coronation.</p>
+          <a class="text-link" href="predictions.html" style="margin-top:8px">The three endings, ranked <span>→</span></a>
+        </div>
+        <figure style="margin:0" class="reveal" data-delay="1">
+          <img src="assets/img/doom-battle.jpg" alt="Doctor Doom pointing across a smoky battlefield in official Avengers: Doomsday key art." loading="lazy">
+          <figcaption class="fine" style="margin-top:8px">Official key art. Marvel Studios.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VERSIONS ================= -->
+  <section class="section" id="versions">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="section-index"><b>04</b> / The versions</span>
+          <h2>Four leaks. <em>One spine.</em></h2>
+        </div>
+        <p class="deck">The details changed because the film changed. The ending did not. Here is how the four major versions relate.</p>
+      </div>
+
+      <div class="table-wrap reveal">
+        <table>
+          <thead><tr><th>Version</th><th>When</th><th>What it adds</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><b>“The full plot” outline</b><br><span class="fine">ComicBookMovie</span></td>
+              <td>28 Feb 2026</td>
+              <td>Earth-10005 cold open; Steve’s son Jim; Earth-828; Loki’s heart; Doom’s family; Battleworld; Emperor Doom.</td>
+              <td><span class="tag t-reported">Largely validated</span></td>
+            </tr>
+            <tr>
+              <td><b>The four-page revision</b><br><span class="fine">9to5Marvel</span></td>
+              <td>May 2026</td>
+              <td>Baseball game; Wakanda/Talokan council; Namor; Sue’s treaty; Sentinels; Boris; the mask; Loki’s spine.</td>
+              <td><span class="tag t-leak">Reshoot-era</span></td>
+            </tr>
+            <tr>
+              <td><b>The viral thread</b><br><span class="fine">@Nomoremutants22</span></td>
+              <td>21 Aug 2026</td>
+              <td>Earth-96238; Magneto/Guardians destroy NY; Tobey dies; Franklin kidnapped; six-name death list.</td>
+              <td><span class="tag t-contested">Bones credible, detail fanfic</span></td>
+            </tr>
+            <tr>
+              <td><b>The December thread</b><br><span class="fine">buzzingmovie</span></td>
+              <td>3 Dec 2026</td>
+              <td>Doom’s wife/son; Ghost Rider; Doom as first ally; same ending.</td>
+              <td><span class="tag t-contested">Unverified</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note reveal" style="max-width:900px;margin-top:24px">
+        <h4>Where all four agree</h4>
+        <p>Doom’s family is dead. Steve’s stolen timeline is the provocation. Loki is killed for his power. Doom wins. Battleworld is built. The survivors’ memories are wiped.</p>
+        <p>That convergence is why the ending is graded higher than any individual death. When four independent leakers who disagree about almost everything land on the same final image, the final image is probably real.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="cta">
+    <div class="cta-inner">
+      <div class="reveal">
+        <span class="eyebrow">Read next</span>
+        <h2>The full leak, <em>chapter by chapter.</em></h2>
+        <p>Every beat from the cold open to the second post-credits scene, with the contradictions left visible. Then the predictions: what I think actually happens, how confident I am, and how it could be wrong.</p>
+      </div>
+      <div class="reveal" data-delay="1">
+        <a class="btn" href="leak.html">Open the leak file <span>→</span></a>
+      </div>
+    </div>
+  </section>
 
 </main>
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div><span class="eyebrow">PROJECT DOOMSDAY · OPEN ARCHIVE</span><p>Evidence first. Interpretation second. Prediction last.</p></div>
-    <div class="footer-right"><a href="index.html">Return to command centre</a><span>Last audited: 9 December 2026</span></div>
+
+<footer class="site-foot">
+  <div class="foot-inner">
+    <div class="foot-brand"><span class="brand-d" aria-hidden="true">D</span><b>DOOMSDAY · THE LEAK ISSUE</b></div>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="index.html">The file</a>
+      <a href="leak.html">The leak</a>
+      <a href="predictions.html">Predictions</a>
+      <a href="evidence.html">Evidence</a>
+      <a href="sources.html">Sources</a>
+    </nav>
   </div>
-  <p class="disclaimer">Unofficial fan research. Not affiliated with Marvel Studios, Disney or Marvel Comics. Film story predictions are explicitly labelled and may be wrong.</p>
+  <p class="disclaimer">Unofficial, non-commercial fan research archive. Not affiliated with Marvel Studios, Disney or The Walt Disney Company. Official imagery © Marvel Studios / Disney, reproduced for commentary and criticism. Leaks are unverified by nature; every claim is labelled CONFIRMED, REPORTED, LEAK, CONTESTED or THEORY. Nothing here should be treated as a review of the finished film.</p>
+  <div class="foot-bottom"><span>Compiled Dec 2026 · spoilers throughout</span><span>Set in Anton, Bodoni Moda, Inter Tight &amp; Space Mono</span><span>© <span id="year">2026</span> fan archive</span></div>
 </footer>
+
+<script src="assets/js/doom.js" defer></script>
 </body>
 </html>
