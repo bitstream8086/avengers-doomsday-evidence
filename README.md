@@ -13,7 +13,7 @@ The site is built around the film's leaked plot, not its marketing. It skips the
 | `predictions.html` | Twelve confidence-graded calls, the death pool, three possible endings, six wildcards and the falsifiers |
 | `evidence.html` | Dated timeline of confirmations, official image gallery, on-record quotes, release and runtime facts |
 | `dispatch.html` | Release-week intelligence: Magneto before a dying Earth, the “stolen lives” child edit, the unverified 19-page document, hidden cast and the late prediction board |
-| `sources.html` | All 47 sources, grouped as official, reporting, leaks and comics context, with a methodology note |
+| `sources.html` | All 56 sources, grouped as official, reporting, leaks and comics context, with a methodology note |
 
 `avengers-doomsday-investigation.html` is a legacy redirect to `index.html`.
 
