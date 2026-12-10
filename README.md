@@ -66,7 +66,7 @@ The ComicBookMovie article “The End of the World” (S43) is classified as a u
 
 ## Current audit notes
 
-The current source registry contains **67 uniquely identified records** (S01–S64, with intentional gaps in the numbering). The dossier contains **53 uniquely identified evidence entries** (E-001–E-053). The registry distinguishes official source material from secondary scene descriptions and records event dates separately from publication dates when known.
+The current source registry contains **67 uniquely identified records** (S01–S67, with intentional gaps in the numbering). The dossier contains **53 uniquely identified evidence entries** (E-001–E-053). The registry distinguishes official source material from secondary scene descriptions and records event dates separately from publication dates when known.
 
 The official still gallery uses image assets linked from Disney's current film page. Those stills are credited to Marvel Studios / Disney and are promotional evidence, not plot summaries.
 
