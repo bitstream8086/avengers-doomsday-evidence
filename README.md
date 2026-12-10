@@ -8,15 +8,16 @@ The site is built around the film's leaked plot, not its marketing. It skips the
 
 | File | Purpose |
 |---|---|
-| `index.html` | Cover dossier: the film in one breath, confirmed marketing, seven deep cuts, the death board, the ending and a comparison of the four leak versions |
+| `index.html` | Cover dossier: the film in one breath, confirmed marketing, eight deep cuts, the death board, the ending and a comparison of the four leak versions |
 | `leak.html` | The full plot, chapter by chapter — cold open to both post-credits scenes — with the contradictions left visible |
 | `opening-audit.html` | Opening-sequence source lineage: first reports, copied/expanded versions, Earth-number conflicts and falsifiable predictions |
 | `court-audit.html` | Latverian court mystery: Boris, the masked magician, the Doom Guard, conflicting removal reports and the Strange identity test |
-| `predictions.html` | Twelve confidence-graded calls, the death pool, three possible endings, eleven wildcards and the falsifiers |
+| `motive-audit.html` | Doom’s motive and relationships: Peggy’s reported allegiance, Sue’s personal history with Doom, the Valeria wife-name rumour and the competing story models |
+| `predictions.html` | Twelve confidence-graded calls, the death pool, three possible endings, twelve wildcards and the falsifiers |
 | `evidence.html` | Dated timeline of confirmations, official image gallery, on-record quotes, release and runtime facts |
 | `dispatch.html` | Release-week intelligence: Magneto before a dying Earth, the “stolen lives” child edit, the unverified 19-page document, hidden cast and the late prediction board |
 | `connections.html` | The indirect evidence: Tom Holland’s set slip, the Brand New Day post-credits corridor, official LEGO rosters, Hot Toys and Funko |
-| `sources.html` | All 93 source records, grouped as official, reporting, leaks and comics context, with a methodology note |
+| `sources.html` | All 98 source records, grouped as official, reporting, leaks and comics context, with a methodology note |
 
 `avengers-doomsday-investigation.html` is a legacy redirect to `index.html`.
 
