@@ -487,6 +487,7 @@ td .tag{margin-top:4px}
 .prob{display:flex;align-items:center;gap:10px;font:400 .6rem var(--mono);color:var(--acid)}
 .prob-bar{height:2px;background:rgba(255,255,255,.12);flex:1;position:relative}
 .prob-bar i{position:absolute;left:0;top:0;bottom:0;background:var(--acid)}
+.prediction>.prob-bar{flex:0 0 2px;width:100%;margin:6px 0}
 
 /* ---------- Gallery ---------- */
 .gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
@@ -576,6 +577,8 @@ td .tag{margin-top:4px}
 }
 @media(max-width:560px){
   .head-inner{gap:10px}
+  .card-top{flex-wrap:wrap;align-items:flex-start}
+  .card-top .tag{white-space:normal}
   .countdown{display:none}
   .brand-txt b{font-size:.9rem}
   .hero h1{font-size:clamp(2.9rem,16vw,4.7rem)}
